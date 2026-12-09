@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Morning brief · Ryan · Wed Dec 9, 2026</title>
+<style>
+
+  :root {
+    --bg: #0f1419;
+    --card: #1a222c;
+    --border: #2a3544;
+    --text: #e8eef5;
+    --muted: #9aabbd;
+    --accent: #5b9fd4;
+    --body: #c5d4e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+    padding: 20px 14px 56px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.3rem; font-weight: 650; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 18px; }
+  button {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #1e3a55; border-color: var(--accent); }
+  .slate {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 14px;
+  }
+  .slate h2 {
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); margin: 0 0 10px;
+  }
+  .slot { padding: 12px 0; border-top: 1px solid var(--border); }
+  .slot:first-of-type { border-top: none; padding-top: 0; }
+  .slot strong { display: block; font-size: 0.98rem; margin-bottom: 0; }
+  details.pack {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    margin-bottom: 10px; overflow: hidden;
+  }
+  details.pack > summary {
+    list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.pack > summary::-webkit-details-marker { display: none; }
+  details.pack > summary::after { content: none; }
+  .expand-pill {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    color: #0f1419;
+    background: var(--accent);
+    border-radius: 999px;
+    padding: 4px 10px;
+    line-height: 1.2;
+  }
+  .expand-pill::after { content: "Expand"; }
+  details.pack[open] .expand-pill::after { content: "Collapse"; }
+  .body {
+    padding: 0 16px 16px; border-top: 1px solid var(--border);
+    color: var(--body); font-size: 0.92rem;
+  }
+  .body h3 {
+    color: var(--muted); font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.04em; margin: 14px 0 6px;
+  }
+  .body ul, .body ol { margin: 0; padding-left: 1.15rem; }
+  .body li { margin: 6px 0; }
+  .body p { margin: 6px 0; }
+  .body b { color: var(--text); }
+  .note { margin-top: 18px; color: var(--muted); font-size: 0.8rem; }
+
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Morning brief · Ryan</h1>
+      <p class="meta">Wed Dec 9, 2026 · unique dated URL · packs start collapsed</p>
+    </header>
+
+    <div class="toolbar">
+      <button class="primary" type="button" onclick="setAll(true)">Expand all</button>
+      <button type="button" onclick="setAll(false)">Collapse all</button>
+    </div>
+
+    <section class="slate">
+      <h2>Today’s slate</h2>
+      <div class="slot">
+        <strong>12:15 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/J15B8NkJK4rsQgNMYvj4">Zach Anderson</a> · Call 1 · DCA Tax Planning</strong>
+      </div>
+      <div class="slot">
+        <strong>1:30 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/V2SvMLE87U5KSY1cjRPh">Kim Blyleven Cohn</a> · Call 3+ · Lifestyle Marketing LLC</strong>
+      </div>
+      <div class="slot">
+        <strong>2:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/fq7OlNwP50cXi61UPAwT">Dean Macko and Jeremy</a> · Call 3+ · Scalafai</strong>
+      </div>
+      <div class="slot">
+        <strong>3:30 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/WSFSeEinuvzFXfjJhvxZ">Amanda Greene</a> · Call 1 · Tradeverifyd</strong>
+      </div>
+    </section>
+
+    <details class="pack">
+      <summary><span>Zach Anderson · Call 1 · 12:15 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Zach Anderson · DCA Tax Planning · Call 1 · Wed Dec 9, 2026, 12:15 PM ET (10:15 AM Arizona / MST) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Zach Anderson is listed on the DCA Tax Planning team page as Tax Savings Coordinator. The page says his job is to connect with business owners and find tax savings strategies that lower their tax bill (DCA Tax Planning &quot;Our Team&quot; page).</li>
+<li>His LinkedIn headline calls him Tax Planning Strategist at DCA Tax Planning, a role he has held since December 2022 (his LinkedIn profile).</li>
+<li>He is based in Goodyear, Arizona, near Phoenix. The firm itself is based in Freeland, Washington, on Whidbey Island (his LinkedIn profile; DCA Tax Planning website).</li>
+<li>Before DCA, he owned AZ Auto Recovery in Phoenix from 2017 to 2023, a business that recovered US vehicles from impound in Mexico (his LinkedIn profile).</li>
+<li>The firm&#x27;s owner and founder is Daren C. Anderson, CPA. Zach shares Daren&#x27;s last name, but no public source says how they are related, so don&#x27;t assume. Ask early whether Daren, as owner, needs to be part of a decision on a marketing investment.</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>DCA Tax Planning is a year-round tax planning firm. It sells proactive tax strategy, not just tax return preparation, and says the most important work starts after April 15th (DCA Tax Planning &quot;About&quot; page).</li>
+<li>Each client meets the team quarterly to review savings, check estimated taxes owed and adjust strategies. The firm also offers tax preparation, bookkeeping and CFO services (DCA website &quot;How it works&quot;; Yahoo Local listing).</li>
+<li>The front door is a free &quot;Tax Savings Diagnosis&quot; or strategy session. The booking link on the site is a shared Calendly for Zach and Daren (DCA Tax Planning home page).</li>
+<li>The website says clients save an average of $27,675 per year in taxes. Zach&#x27;s LinkedIn headline says $26,534 (DCA Tax Planning home page; his LinkedIn profile).</li>
+<li>Popular strategies include switching to an S corporation, the Augusta rule, accountable reimbursement plans and cost segregation for short-term rentals (Whidbey News-Times sponsored article, Oct 28, 2025; Zach&#x27;s LinkedIn post, May 8, 2026).</li>
+<li>Size: small. LinkedIn lists 6 employees and says it was founded in 2018. PitchBook lists 9 employees, and the team page names 9 people, including Daren, a tax manager, tax advisors, client account managers and admin staff (DCA LinkedIn company page; PitchBook; DCA team page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Small and mid-sized business owners, including self-employed people and 1099 contractors (his LinkedIn profile; Whidbey News-Times sponsored article).</li>
+<li>Real estate investors and short-term rental owners (DCA website news posts; Zach&#x27;s LinkedIn cost segregation post).</li>
+<li>Real estate agents. The website has a dedicated &quot;For Real Estate Agents&quot; page (DCA Tax Planning website).</li>
+<li>They work with clients across the country, not only locally (PitchBook; DCA website).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Their buyers pay more tax than they need to because they only think about taxes at filing time, when it is too late to change anything (Whidbey News-Times sponsored article).</li>
+<li>DCA finds legal strategies ahead of time, writes them into a tax plan and helps clients put them in place and document them correctly (Daren Anderson&#x27;s LinkedIn profile).</li>
+</ul>
+<h3>What’s interesting for this call</h3>
+<ul>
+<li>He registered for our Dec 1 masterclass from an email campaign. About an hour later he booked this call from the webinar chat link. His GHL &quot;Zoom attended&quot; field says No, so ask him what he saw of the webinar rather than assuming he watched it.</li>
+<li>On the booking form, his reason for the call is &quot;booking more leads.&quot; He picked &quot;10-25K&quot; for deal size per year and answered Yes to &quot;interested in AI automation.&quot; Ask what the 10-25K means to him: one client&#x27;s yearly fee, or the new revenue he wants.</li>
+<li>They already use a free-diagnosis funnel with a savings calculator on their website, and they post tax tips on Facebook and LinkedIn. Ask how many diagnosis calls they book each month, where those prospects come from, and how many become paying clients.</li>
+<li>Timing: it is mid-December, and their website is pushing year-end tax planning before December 31. Ask whether year-end is their busiest time for new clients, or whether their busy season is tax season.</li>
+<li>He lives in Arizona, which is on Mountain Standard Time all year. The call starts at 10:15 AM his time.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Ken Baron and Rory Zipper of ZEA Financial, an independent financial planning firm that helps high-net-worth clients reduce tax risk in retirement. Before quantumSCALE they had 2 to 3 new-client meetings a month from cold calling, referrals and paid lead services. With the webinar system they booked 87 calls from March to November 2025, and they added over $400k in new revenue in about a year. They are the closest match to a tax-focused advisory firm selling to business owners, so bring them up when Zach talks about wanting more booked calls. Proof page: https://quantums-institute.com/due-diligence-consultingandprofessional</li>
+<li>Jason Rotman of Elevate Financial, a financial advisor who builds tax-savvy life insurance strategies for high-net-worth families. In his own words, the system &quot;has produced more quality leads in literally a month. Then I probably got in nine to 12 months of just traditional prospecting and it&#x27;s like a machine now.&quot; Bring him up if Zach doubts that business owners or higher-income buyers will attend a webinar, or worries about compliance with cold outreach in a regulated industry. Proof page: https://quantums-institute.com/due-diligence-consultingandprofessional#section-UCiG71YLFS</li>
+</ul>
+      </div>
+    </details>
+
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+    <details class="pack">
+      <summary><span>Kim Blyleven Cohn · Call 3+ · 1:30 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+<p><b>Kim Blyleven Cohn · Lifestyle Marketing LLC · Call 3+ · Wed Dec 9, 2026, 1:30 PM ET (11:30 AM Mountain, 20 min) · Ryan Matsumori</b></p>
+<h3>Where we left it</h3>
+<ul>
+<li>What she agreed: On yesterday&#x27;s demo (Tue Dec 8) Kim said &quot;I&#x27;m pretty much already sold on it&quot; and &quot;I definitely want to go.&quot; She chose the done-with-you option, and she likes learning as she builds. She asked you to send the agreement and payment link so she could sign by tomorrow.</li>
+</ul>
+<ul>
+<li>What paused the close: Nothing is blocking her except life. Her 95-year-old father-in-law broke his hip this week, a friend arrives Thursday, and her daughter comes home Sunday. She said onboarding would probably not happen until the middle of next week.</li>
+</ul>
+<p>She also has not found her business card details yet. She wants to check its APR and limit before she pays.</p>
+<ul>
+<li>Email status: Your wrap-up draft &quot;Kim — quantumSCALE wrap-up + next steps&quot; (r-4058559520279498156) is still unsent. The last email Kim received from you is the agreement and payment email from yesterday at 3:46 PM ET. Nothing from Kim is in your inbox.</li>
+</ul>
+<ul>
+<li>Who else matters: No one else was named in the decision. She made the choice herself on the call, and her husband was only mentioned as having a good job.</li>
+</ul>
+<ul>
+<li>Money and terms on the table: Done-with-you was $8,000. For a December start you took $500 off, which makes it $7,500, and you added a seventh month. Financing is a 17% uplift over 12 months.</li>
+</ul>
+<p>Kim reacted to the financing by working out that it costs more, and she said she would rather pay in full. She likes that the fee can be a 2026 business expense.</p>
+<ul>
+<li>Whose court the ball is in: At 3:46 PM ET yesterday (Tue Dec 8) you emailed Kim the agreement link and a payment link. The payment link checks out at $7,495 one time, not $7,500. It is Kim&#x27;s court to review, sign, and pay.</li>
+</ul>
+<ul>
+<li>Status check (Wed Dec 9, 2:53 AM Mountain): No sign that Kim has signed or paid.</li>
+</ul>
+<ul>
+<li>Whop: There is no payment from her email or her company. Her payment link (plan_ChJYrBPjdi5qN, $7,495) has zero payments, and she is not a Whop member.</li>
+<li>GHL: Her main contact has no customer or won tag. The duplicate contact &quot;kim&quot; (na193CFPyTfGfZth3yOA) has no email, no tags, and no notes.</li>
+<li>Opportunity x33a7IMoLqPKeYH1tDm1: It sits on the duplicate contact and is in &quot;Hot List (Verbal Commit)&quot; with value $3,000. The value does not match the $7,495 or $7,500 deal. Your real contact V2SvMLE87U5KSY1cjRPh has a second opportunity (2feE24nFbtTlIADPlPIL) in the &quot;Duplicates&quot; stage with $0.</li>
+<li>Signed agreement: No tool I have shows whether the agreement link was signed, so confirm that yourself.</li>
+<li>Today&#x27;s meeting: GHL shows appointment 2VL3TLu3aVJylRl7N5Hi as confirmed, 1:30 PM ET (11:30 AM Mountain). The title now says &quot;Kim&quot;, not &quot;Kimm&quot;.</li>
+</ul>
+<h3>Emotional state / close readiness</h3>
+<ul>
+<li>How she feels about closing: Excited and ready, but stretched thin. She wants to do it and said it will &quot;push my 2027.&quot;</li>
+</ul>
+<ul>
+<li>What is creating urgency: The year-end tax write-off, the December price, and the extra seventh month. She said she needs write-offs this year.</li>
+</ul>
+<ul>
+<li>What could kill it: Her family emergency taking over the week, and anything that feels like pressure. She said she is a walk-before-you-run person and that her client relationships matter to her.</li>
+</ul>
+<ul>
+<li>Fears still alive: Whether she can handle the workload with her stress level, and whether her offer is ready enough to sell. Earlier she also said the &quot;scare factor&quot; with programs like this is the price tag.</li>
+</ul>
+<h3>Open blockers</h3>
+<ul>
+<li>Agreement not yet signed or paid. This is the main item, and it is mostly paperwork and timing.</li>
+</ul>
+<ul>
+<li>Her business card details. She said she needs to find the APR and limit before she pays, and that she would get you the card by today, Wednesday.</li>
+</ul>
+<ul>
+<li>What the agreement says. On the call you promised a 3x guarantee in writing, a seventh month, and a pause guarantee. Your example used 3x of $8,000, which is $24,000, and at the $7,495 or $7,500 price the matching number is about $22,500. Read the agreement yourself before the call so it matches what you told her.</li>
+</ul>
+<ul>
+<li>The financed numbers. You said $784 a month and $9,408 on tape, but 17% of $8,000 works out to $9,360 and $780 a month. At $7,500 it would be $8,775, or about $731 a month. She chose to pay in full, so only fix this if she asks.</li>
+</ul>
+<h3>Objections + how we fight them</h3>
+<ul>
+<li>Objection: &quot;I need help putting my offers together.&quot; In her words, the biggest thing she needs help with is the offers.</li>
+</ul>
+<ul>
+<li>Status: half-handled. You told her the daily go-to-market office hours will help her package her services.</li>
+</ul>
+<ul>
+<li>Overcome with: Remind her that this is exactly what the first month is for. She can bring her current pricing to the live Monday through Friday sessions, and the first calls with prospects will show her what people really need.</li>
+</ul>
+<ul>
+<li>Full story to tell: Shamayah Sarrucco runs Leadership Mastery, a leadership development and consulting firm. She had been a LinkedIn specialist for years, and she still was not sure of her exact niche. In her own words she wanted &quot;a system&quot; that is &quot;practical and scalable.&quot; She says her first webinar had 420 people register, and she now reports consistently over 400 registrations, about 60% participation, and about 15 to 20 sales calls a month. The webinars themselves helped her find which audience responds.</li>
+</ul>
+<ul>
+<li>How to deliver it: Say it half-offhand, like &quot;You remind me of Shamayah, who was not sure of her niche either.&quot; Do not read the numbers off a list.</li>
+</ul>
+<ul>
+<li>Exact land line: &quot;Kim, you do not have to have the perfect offer before we start. The webinars and the first calls are how you find it, just like Shamayah did.&quot;</li>
+</ul>
+<ul>
+<li>Objection: &quot;I do not know if I want to invest not knowing the result.&quot; This came up on Call 1 and she will feel it again while signing.</li>
+</ul>
+<ul>
+<li>Status: handled on the call, but fragile. She heard the 3x guarantee, she asked if it is in writing, and you said yes.</li>
+</ul>
+<ul>
+<li>Overcome with: Point her to the guarantee wording in the agreement and let her read it herself. Remind her she can start small at 30,000 invites a month and that the pause guarantee protects her if life gets in the way.</li>
+</ul>
+<ul>
+<li>Full story to tell: Darrin Glesser runs Darrin Glesser Coaching, a life transformation coach for corporate professionals dealing with burnout. When he started, he was struggling to pay rent, and he ran the whole system on under $50 a month. His first webinar had only two or three people. By his eighth webinar he had 50 attendees. He landed his first client within two months and reached about $10,000 a month by month six.</li>
+</ul>
+<ul>
+<li>How to deliver it: Tell it as a story about starting small and getting better each webinar. Say that his first webinar was tiny, so the first one being small is normal.</li>
+</ul>
+<ul>
+<li>Exact land line: &quot;Darrin&#x27;s first webinar had two or three people. The point is not that the first one is perfect. It is that every two weeks we improve it, and you are already protected by the guarantee.&quot;</li>
+</ul>
+<ul>
+<li>Objection: &quot;Can I really handle the workload with my family and my stress level?&quot; She raised the same worry on Call 1.</li>
+</ul>
+<ul>
+<li>Status: half-handled. You gave her hours, the seventh month, and the pause guarantee, and she called the pause guarantee a selling point.</li>
+</ul>
+<ul>
+<li>Overcome with: Say it simply. Done-with-you is about 40 hours spread over the build, and she sets the pace. The pause guarantee means if the hospital or the holidays take over, she pauses and loses no time.</li>
+</ul>
+<ul>
+<li>Story: No client story fits better than the guarantee itself here. Use the pause guarantee as written in the agreement.</li>
+</ul>
+<ul>
+<li>Exact land line: &quot;You set the pace, and if life takes over, you pause and come back. You do not lose the time.&quot;</li>
+</ul>
+<h3>Story ammo for THIS close</h3>
+<ul>
+<li>Shamayah Sarrucco, Leadership Mastery: use for &quot;my offer is not ready.&quot; Full story is in objection 1 above.</li>
+</ul>
+<ul>
+<li>Darrin Glesser, Darrin Glesser Coaching: use for &quot;what if it does not work&quot; and &quot;I want to start small.&quot; Full story is in objection 2 above.</li>
+</ul>
+<ul>
+<li>Felix Petzel, Panda Media: Kim already has his story in your Call 1 email. He ran a social selling agency for a living and still found two things he had not seen. Use him only if she says &quot;I already know outreach.&quot; He also reports his first webinar had 300 registrations and 17 qualified sales calls.</li>
+</ul>
+<h3>Path to close</h3>
+<ul>
+<li>Before the call, check whether Kim signed or paid. If yes, move straight to onboarding times.</li>
+</ul>
+<ul>
+<li>Open by asking how her father-in-law is doing. Then ask if she had time to read the agreement and what questions came up.</li>
+</ul>
+<ul>
+<li>Walk her through the parts she cared about: the 3x guarantee wording, the seventh month, the pause guarantee, and the monthly running costs of about $800 with the assistant or about $530 without.</li>
+</ul>
+<ul>
+<li>Confirm she will pay in full. If she asks about her card, tell her to check the APR and limit and that you will wait.</li>
+</ul>
+<ul>
+<li>Ask her to e-sign and pay on the call, or by the end of today, which is what she told you she would do. Then pick the one-hour onboarding slot that works around her family.</li>
+</ul>
+<h3>If / then</h3>
+<ul>
+<li>If she has already signed and paid, then congratulate her, confirm the seventh month is in her agreement, and book onboarding.</li>
+</ul>
+<ul>
+<li>If she has not found her card, then say &quot;No rush. Can we say you sign and pay by the end of today, and I send you onboarding times for next week?&quot;</li>
+</ul>
+<ul>
+<li>If she asks about financing, then be honest that it costs more and that she is right to prefer paying up front. Only quote a monthly number after you have checked the math.</li>
+</ul>
+<ul>
+<li>If she asks whether the fee is a tax write-off, then say that is a question for her accountant.</li>
+</ul>
+<ul>
+<li>If she says the week is too much, then remind her of the pause guarantee and that she already said the middle of next week works for onboarding.</li>
+</ul>
+<h3>Exact next step to leave with</h3>
+<p>E-sign and pay on the call. If she cannot, a dated commitment: signed and paid by the end of Wednesday, December 9, which is what she said, with the one-hour onboarding booked right after checkout. A vague &quot;I will get to it&quot; is not the leave-behind.</p>
+      </div>
+    </details>
+
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+    <details class="pack">
+      <summary><span>Dean Macko and Jeremy · Call 3+ · 2:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+<p><b>Dean Macko and Jeremy Antoniuk · Scalafai · Call 3+ (4th meeting, go or no-go) · Wed Dec 9, 2026, 2:00 PM ET (12:00 PM MT, 1:00 PM CT for Jeremy in Austin) · Ryan</b></p>
+<h3>Where we left it</h3>
+<ul>
+<li>READ THIS FIRST: Yesterday, Tuesday Dec 8, Dean emailed Ryan and asked him to cancel today&#x27;s call. He passed along Jeremy&#x27;s reaction to the pricing and asked Ryan to &quot;see how we can address his concerns.&quot; Ryan answered by email the same day and did not cancel. As of this prep there is no reply from Dean or Jeremy, and the meeting still shows as confirmed in GHL. Before 12:00 PM MT, check whether they are still planning to join. This is no longer the paperwork call that Dec 1 pointed to. It is a call to rescue the structure of the deal.</li>
+</ul>
+<ul>
+<li>What they agreed to on Dec 1: Dean said the system provides value and that his company is interested. On the 3rd meeting (Dec 1; Jeremy was invited, but he does not speak anywhere on the recording, although Ryan&#x27;s follow-up email says all three of you reconnected, so check whether he joined late), Dean said &quot;you guys provide value. We&#x27;re interested.&quot; He called Scalafai&#x27;s webinar-plus-calendar-invite approach &quot;the most unique solution that I&#x27;ve seen.&quot; He called the 50% money-back guarantee &quot;fantastic.&quot; When Ryan asked whether a yes would be an immediate go, Dean said: &quot;No, it will probably be a let&#x27;s go. Let&#x27;s get the paperwork done in December so that we can launch in earnest in January.&quot; Dean also asked for eight to nine days to talk with Jeremy, and they booked today at 2:00 PM ET.</li>
+</ul>
+<ul>
+<li>What paused the close: money, and who carries the risk. On Dec 1 Dean said the up-front price was a non-starter for Jeremy: &quot;Jeremy told me yesterday it&#x27;s, it&#x27;s a non starter with us. To pay that much upfront without any kind of performance guarantees or other payment solutions, billing solutions.&quot; On Dec 8 Jeremy went further, in his own words relayed by Dean: &quot;So $2,167 per month = $26,004? That&#x27;s going the wrong way, essentially a 30% premium for monthly vs us accepting 100% of the risk up front, which is ridiculous. We need more performance-based pricing, and an option to terminate up to month 6.&quot; Dean added: &quot;is there a fee we can pay for 30 booked 1:1 meetings?&quot;</li>
+</ul>
+<ul>
+<li>Who else matters: Jeremy Antoniuk, founder and CEO in Austin, decides on spend. Dean Macko, who has about 30 years in market research, is the champion. On Nov 9 Dean said: &quot;It&#x27;s just Jeremy and me and frankly, if I say we&#x27;re going to do something, he&#x27;s typically, yes.&quot; On Dec 1 he said &quot;I&#x27;m not the one spending the money.&quot; Jeremy has not been heard on a recording with Ryan since the Nov 10 custom demo. Everything Ryan knows about Jeremy&#x27;s position since then comes through Dean&#x27;s retelling or through Dean quoting Jeremy.</li>
+</ul>
+<ul>
+<li>Whose court the ball is in: Ryan answered Jeremy&#x27;s pricing note on Dec 8 with a question: &quot;Are you saying the $22,992 (or 15% less if you invest in full) for a system you own year over year with our performance guarantee does not work for you?&quot; Dean and Jeremy have not answered. The ball is with Jeremy, but Ryan has to earn the answer on this call.</li>
+</ul>
+<h3>What the offer on the table is, in exact words (so nothing gets misquoted)</h3>
+<p>From the Dec 1 tape (Ryan unless noted):</p>
+<ul>
+<li>Price: &quot;It&#x27;s either 18k up front or you can spread it out over 12 months.&quot; Then: &quot;We&#x27;re giving anyone that comes in in December $1,000 off the investment. So for you, that would go down to 17 if you did it up front.&quot;</li>
+<li>Monthly plan: &quot;there&#x27;s a 17% uplift to the principal in order to finance it for you over 12 months. So that now discounting you to 17k plus what is needed to finance it, that brings it to a 20k principal divided by 12 months, you&#x27;re looking at 1666 a month for the consulting fee.&quot;</li>
+<li>Running cost: &quot;500 a month operational to keep the engine running, the cost of the data, the cost of the tools, and the cost of the assistant that we give you.&quot; Ryan added: &quot;We don&#x27;t make any margin on the running costs, by the way.&quot; Ryan summarized: &quot;think 2200 a month for 12 months and then after that, 500 bucks a month.&quot;</li>
+<li>Standard guarantee as Ryan described it that day: &quot;a 3x ROI on your investment with us within six months. If you don&#x27;t achieve that, we continue to work with you for free until you do.&quot;</li>
+<li>New 50% money-back guarantee: &quot;it&#x27;s one month build, two months testing, and then month three, four, and five, really operating it at scale that if in six months you don&#x27;t get a minimum of 10 calls booked in a month from our system, we&#x27;ll give you 50% of your money back.&quot; Ryan also said the clients must be doing their part: &quot;we have some behavioral standards that you need to meet.&quot;</li>
+<li>Dean&#x27;s reaction to the guarantee: &quot;The guarantee is fantastic,&quot; followed by &quot;it&#x27;s like Honda putting a 60 day guarantee on, on their cars,&quot; meaning he believes 10 meetings a month is &quot;more than doable,&quot; so the guarantee does not lower the risk in his eyes.</li>
+<li>What Ryan said about next year: starting in January or February the company is &quot;turning to an agency model&quot; where a new customer would &quot;pay us ten grand down and then five grand a month, month after month forever,&quot; and Ryan added &quot;I think they&#x27;re still working out the details.&quot;</li>
+</ul>
+<p>From the written terms Ryan sent on Dec 1 and Dec 8 (Gmail thread &quot;Dean and Jeremy - Your Custom Demo w/ Ryan&quot;):</p>
+<ul>
+<li>In full: $16,995 (Whop checkout plan_a5rDppLcdumWt). Monthly: 12 payments of $1,666, which is a $19,992 principal (Whop checkout plan_5vTimkDL3jUge). The running cost is $500 a month in both cases.</li>
+<li>The $1,000 reduction is available &quot;when you enroll by Wed 12/23/26.&quot; The tape said &quot;December&quot;; the email gives Dec 23 as the date.</li>
+<li>The e-sign agreement link in that email is https://link.quantuminst.com/documents/v1/ed175d67-d36e-4ca5-8a10-84547a3c0d06?locale=en-US</li>
+<li>Dec 8 wording on the guarantee: &quot;We guarantee that our system will prove, within 6 months, that it is able to produce, at a minimum, 10 booked meetings a month... or 50% of your Program Fee back.&quot;</li>
+</ul>
+<p>Plain-English math to have in your head (my arithmetic from those numbers):</p>
+<ul>
+<li>Jeremy&#x27;s 30% appears to compare twelve months of the monthly plan ($2,167 times 12 equals $26,004) with only six months of the in-full plan ($16,995 plus six months of $500 equals $19,995). Those are not the same period. $26,004 divided by $19,995 is 1.30, which is where the 30% comes from.</li>
+<li>The true difference between the two plans is the financing cost on the program fee: $19,992 minus $16,995 equals $2,997. That is about 17.6% of the in-full fee. Over the first twelve months, all-in, it is $25,992 monthly versus $22,995 in full, so also $2,997, which is about 13%. The $500 a month is the same on both plans.</li>
+<li>Ryan already sent this correction on Dec 8: &quot;$22,992 - $19,995 = $2,997 Difference in Yr 1. $2,997 / $19,995 = 14.9% Difference in Yr 1 (not 30%).&quot; Jeremy and Dean have not answered it. Be careful with that table, because it labels both plans &quot;6 month spend&quot; ($19,995 and $22,992) while the monthly plan is paid over twelve months, so Jeremy can pick it apart. The cleaner version to say out loud is: &quot;the monthly plan costs $2,997 more over the year, and the running cost is identical.&quot;</li>
+<li>Value of the 50% guarantee in dollars: half of $16,995 is $8,497.50 if they pay in full. Half of $19,992 is $9,996 if they pay monthly.</li>
+<li>Their own numbers on payback: on Nov 9 Dean quoted $13,000 for a single do-it-yourself research project and $15,000 if Scalafai runs it, and said a recent deal closed at $150,000. On Nov 10 Dean said a new client might be worth only about $40,000 in year one (he used a client named DCDX as the example) and that $120,000 was too high. Ryan proposed cutting it in half to $60,000 to be conservative, Jeremy said &quot;Yeah, okay,&quot; and Jeremy asked to keep the close rate at a conservative 25%. Ten booked meetings in a month at a 25% close rate is two to three new clients. Even at their lowest project price of $13,000, that is about $32,500 of new work from one month at the minimum the guarantee tests for. At Dean&#x27;s $40,000 year-one figure, one new client is about 2.35 times the in-full program fee.</li>
+</ul>
+<h3>Emotional state / close readiness</h3>
+<ul>
+<li>How they feel about closing: Dean is bought in and wants to do it. He gave the system a 7 or 8 out of 10 on Nov 10 and said on Dec 1 that a yes would likely be a &quot;let&#x27;s go.&quot; He is also caught between Ryan and Jeremy, and he said plainly that he is not the one spending the money. Jeremy gave the system an 8 out of 10 on Nov 10 and said that if it is a go, &quot;I think it would be asap.&quot; Since then he has hardened on terms. His Dec 8 wording (&quot;ridiculous&quot;) shows frustration about who carries the risk, not doubt that the system works. Read this as &quot;bought into the idea, blocked on the structure.&quot;</li>
+</ul>
+<ul>
+<li>What creates urgency: Dean has been sending LinkedIn notes by hand through HeyReach. He told you on Nov 9, &quot;I&#x27;m ready to pull the trigger ASAP as soon as I see something.&quot; On Dec 1 he said the system &quot;becomes predictable revenue,&quot; that he would &quot;devote my entire days throughout the week to making sure that this was running fine,&quot; and &quot;It sure beats me sending LinkedIn notes manually.&quot; The company wants to launch in January, and a December start is required for that. The $1,000 reduction ends Wed Dec 23.</li>
+</ul>
+<ul>
+<li>What kills urgency: cash. Dean said they spend about $8,000 a month on Claude tokens while they build the platform (&quot;we&#x27;re eating up cash big time&quot;), that they are a six-employee company, and that they &quot;can&#x27;t pay you 20 right now.&quot; On Nov 9 Dean said they had just raised $330,000 of seed money and were looking for another $400,000 to $500,000. Jeremy said on Nov 10 that a version with &quot;500 bucks a month and a thousand bucks down&quot; would be &quot;great,&quot; and that the full price up front puts them &quot;in a different risk management mode.&quot;</li>
+</ul>
+<ul>
+<li>Fears still alive in the decision: paying a lot before seeing a single booked meeting. Being locked in with no exit. A marketing agency Dean mentioned on Nov 10 (about $3,000 a month, &quot;last I heard&quot;) that &quot;hasn&#x27;t really generated even a single demo.&quot; Brand damage in a small industry where &quot;a lot of people have been in the industry for two decades and they know each other&quot; (Jeremy, Nov 10). Jeremy&#x27;s earlier try at social and email outreach had &quot;very limited success,&quot; which he called being &quot;gun shy.&quot;</li>
+</ul>
+<h3>Open blockers</h3>
+<p>Agreements map (only the beliefs that would change a yes or no):</p>
+<ul>
+<li>Economics and who carries the risk — primary, open. Jeremy wants more performance-based pricing and an exit by month 6, and thinks the monthly plan is a 30% premium. Dean asked whether a fee tied to 30 booked meetings is possible. This is the whole deal right now.</li>
+</ul>
+<ul>
+<li>Decision authority — primary, partly open. Jeremy decides on spend and has not been heard on a recording with Ryan since Nov 10. Ryan has not heard Jeremy&#x27;s reasoning directly since he saw the final terms. Ask who else, such as an investor or board member, has a say, because they are raising money.</li>
+</ul>
+<ul>
+<li>Time and money capacity — secondary, open. Dean says money is tight. On Nov 9 he told you there is one other salesperson, and she works part time. On Nov 10 Ryan said the build takes a total of 15 hours of one person&#x27;s time, and that after testing most clients choose to run two webinars a month, which takes five hours a month of one person&#x27;s time. Ask Dean how many hours a week he will really put in, and who on their side will be that one person.</li>
+</ul>
+<ul>
+<li>Value — mostly settled. Both gave the system a 7 or 8 or higher. Dean said the guarantee threshold is low because the results should be &quot;more than doable.&quot; Do not reopen the pitch.</li>
+</ul>
+<ul>
+<li>Capability and credibility — mostly settled. Dean said on Dec 1 that &quot;we did have a good conversation yesterday morning with that client reference of yours&quot; (Nov 30) and that Cedric &quot;had nothing but great things to say about the traction he was able to get with you guys.&quot; Confirm Jeremy was on that call. Dean also raised a point about Gmail screening calendar invites, and Ryan answered it on the call. Treat this as settled unless Jeremy raises it. Dean&#x27;s own words on the do-it-yourself option: &quot;obviously you guys have the secret sauce&quot; and the webinar advice is &quot;a learning curve that, you know, we&#x27;d rather not figure out ourselves.&quot;</li>
+</ul>
+<ul>
+<li>Remaining blockers that are not money: brand risk from unsolicited calendar invites (Jeremy&#x27;s biggest early worry; on Nov 10 he said it sounded like &quot;a more manageable risk than, you know, that I had coming into the meeting&quot;), and the exact wording of the guarantee in the agreement.</li>
+</ul>
+<p>Things to check or fix before and during the call (each could change the answer):</p>
+<ul>
+<li>The guarantee wording in the agreement. On Dec 1 Ryan described two guarantees, the standard 3x ROI in six months (free work until reached) and the new 50% money back at fewer than 10 meetings a month. The Dec 1 follow-up email lists only the 50% money back. Jeremy also heard the 3x version on Nov 10, when Ryan said: &quot;we guarantee you&#x27;ll contract a minimum of 60k within these six months together&quot; (on the $20,000 consulting fee at that time). At $16,995 in full, three times is $50,985. Confirm what Section 5 of the e-sign agreement actually says before you tell Jeremy what is covered. Also confirm that &quot;10 booked meetings in a month&quot; means one month in the six-month window with at least 10, which is how the Dec 1 email reads (&quot;shown you that it can give you at least 10 meetings in a month&quot;), because Jeremy may read it differently.</li>
+<li>Whether half of the &quot;Program Fee&quot; or half of &quot;your money&quot; is refunded. The tape said &quot;50% of your money back.&quot; The Dec 8 email says &quot;50% of your Program Fee.&quot; Pick one wording and say it the same way as the agreement.</li>
+<li>Whether a refund works the same way on the monthly plan. I do not know how a refund would work against the 12-payment financing plan. Ask Contract and Payment or Lloyd before you promise anything about it.</li>
+<li>Jeremy may not have seen the earlier emails. Ryan&#x27;s Nov 9 email went to a mistyped address for him and bounced. The Nov 10 recap, the Nov 19 email with the Fireflies link and agreement, and the client videos went to Dean only. Jeremy has been copied directly only since Dec 1. Ask whether he has watched the client videos and read the agreement.</li>
+<li>Any term beyond what is already written down. I have no record that Lloyd or the executive team approved a fee per booked meeting, an early exit by month 6, or any change to the locked contract language (&quot;All payments are non-refundable and must be completed in full&quot;). If you want to offer something new today, get a yes from Lloyd or the executive team before 12:00 PM MT.</li>
+</ul>
+<h3>Objections + how we fight them</h3>
+<ul>
+<li>Objection: &quot;The monthly plan is a 30% premium, we accept 100% of the risk up front, and we need more performance-based pricing.&quot; (Jeremy, Dec 8, through Dean)</li>
+<li>Status: open and escalated.</li>
+<li>Overcome with: First, take the number down with calm, plain math, and do it as a favor to Jeremy rather than a correction. The 30% compares twelve months of one plan to six months of the other. The real difference is $2,997 over the year, which is the cost of financing the program fee, and the $500 a month is the same on both plans. Second, ask Jeremy what &quot;performance-based&quot; means to him in dollars: how much he is comfortable paying before the first booked meeting, and how much after. Third, point to what already moves risk onto us: you get a build plus two months of testing, and if the system does not show it can produce at least 10 booked meetings in a month within six months, you get half the program fee back, which is $8,497.50 on the in-full plan. Fourth, ask whether the problem is the total price, the timing of the cash, or who holds the risk. Each has a different answer, and Ryan should not guess.</li>
+<li>Full story to tell: Gene Rosendale, Advocate Advisors. Gene is a founding partner at Advocate Advisors, a boutique investment bank and M&amp;A advisory firm headquartered in Chicago with sister offices in Texas, New York and Washington state. He is the marketing-literate partner at the firm, so he was the one assigned to vet vendors, and he looked at about two dozen firms. Before QuantumSCALE, the firm had paid four marketing agencies over about five years, roughly $36,000 to $48,000 a year, and in total those agencies produced about five qualified prospects and one client. Working with us, they matched five years of that output in six months, before they started to scale. In the eight months of 2025 campaign data we have for them, 62 sales calls were booked. The part to say out loud: Gene said when he first saw it, it sounded too good to be true. That is the same thing Dean said on Nov 10.</li>
+<li>How to deliver it: half-offhand, as an answer to Jeremy&#x27;s point that he pays a marketing vendor first and hopes later. Say it quickly, then go back to Jeremy&#x27;s question. Do not use dollar figures beyond the ones above.</li>
+<li>Exact land line: &quot;Jeremy, Gene&#x27;s firm paid agencies for five years whether or not anything came back. You are asking for a structure where we are on the hook if it does not work, and the 50% guarantee is that. Tell me exactly what number would feel fair to you before the first booked meeting, and let&#x27;s see if I can get there.&quot;</li>
+<li>Prospect link: https://quantums-institute.com/due-diligence-consultingandprofessional#section-LWwnpIIvtM</li>
+</ul>
+<ul>
+<li>Objection: &quot;We want an option to terminate up to month 6.&quot; (Jeremy, Dec 8)</li>
+<li>Status: open. The agreement as locked has no early exit; the guarantee at month 6 is the protection offered today.</li>
+<li>Overcome with: do not say yes or no on the call. First ask what an early exit would protect him from that the guarantee does not. If he says &quot;paying for months of nothing,&quot; show where in the schedule the proof arrives: one month of build, two months of testing, then months three through five operating at scale. Ask what he would need to see at the end of month three to feel safe. Then say honestly that an exit clause is not in the agreement and you would need to take it to the executive team. Offer a specific time you will come back with an answer, and only if you will actually ask. Do not invent a termination term.</li>
+<li>Full story to tell: Cedric Le Rouzo, Cinnamon Consulting. Cedric is the client reference Dean and Jeremy already spoke to on Nov 30. He is a practitioner who sets up partner programs for software companies, and he was brought into a software company called Minit to build its partner program. Minit was sold to Microsoft. After that he started his own firm, Cinnamon Consulting, which sets up partner programs for software companies. For eighteen months he built it by word of mouth, with no website and only his LinkedIn profile, and did about 18 projects. Then he ran his first webinar with us. In his own words from the recorded interview: 63 people attended, 16 of them became qualified sales calls, and he closed one deal from those 16. The next month 128 people attended and it produced 50 sales calls, and by then he had set up five freelancers as part of his team. By the third webinar there were around 300 attendees. He said he then decided to step out of the project to support the growth of the company. His advice is to be dedicated and not join the program if you do not have the time. He is still part of the program.</li>
+<li>How to deliver it: tell it as proof that the system gives you evidence fast, within the first two or three webinars, and that is why the schedule is front-loaded with a build and testing. Do not claim his results will be Scalafai&#x27;s.</li>
+<li>Exact land line: &quot;Cedric did not need six months to know. His first webinar already gave him 16 qualified calls and a closed deal. That is why we put the proof in the first three months, and why the guarantee is built on the same window.&quot;</li>
+<li>Prospect link: https://quantums-institute.com/due-diligence-software#section-q7lxhXlRS_J</li>
+</ul>
+<ul>
+<li>Objection: &quot;Is there a fee we can pay for 30 booked 1:1 meetings?&quot; (Dean, Dec 8)</li>
+<li>Status: new, open. Dean did not say over what period the 30 meetings would be. Our standard offer pays for the build and the system, not per meeting, so ask him what he means.</li>
+<li>Overcome with: say you understand the instinct, since Scalafai itself sells projects at about $13,000 to $15,000 each. Ask what period the 30 meetings covers. Then compare: if it is 30 in a single month, that is three times what the guarantee tests for, and a per-meeting fee at that volume could cost them more than the flat price. Do not make up a per-meeting price. Say you will ask whether a version like that exists and give a time you will answer.</li>
+<li>Full story to tell: Tejas Parikh, Akshar Business Consulting (Akshar Consulting), UK. Tejas is a career finance leader who became a founder. His business transforms finance planning and reporting teams at companies with more than about 100 million in turnover, replacing manual spreadsheets with Power BI and performance-management tools. He sells only to finance directors and CFOs, so his market is small and senior. He said in the recorded interview, &quot;I would recommend this in a heartbeat.&quot; He said he had tried at least half a dozen LinkedIn gurus before and called them &quot;a complete waste of my time.&quot; After his first webinar he reported 250 registrations, more than 80 attendees and 15 qualified sales calls. Over about six months he averaged a bit more than five qualified calls a month, and four of those became clients, each worth around a hundred thousand over their lifetime (do not name a currency, it was not said). He said he still feels he is not maximizing what he was taught. His advice was to put resources behind it: get help from the beginning &quot;so you as a business owner are only making executive decisions.&quot;</li>
+<li>How to deliver it: use it to show that a few well-qualified conversations from the right buyers can carry a business like Scalafai, whose projects start around $13,000 and who closed a $150,000 deal a few weeks before the Nov 9 call. Then use his advice about resourcing to ask Dean how many hours a week he will spend.</li>
+<li>Exact land line: &quot;Tejas sells to CFOs, a small, senior group. He got about five qualified calls a month and four became clients. For a company like yours, the question is not only how many meetings, it is how good they are, and who on your side takes them.&quot;</li>
+<li>Prospect link: https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s</li>
+</ul>
+<ul>
+<li>Objection (likely, not yet said this way): &quot;We could build the lead list and calendar invites ourselves.&quot; (Dean on Dec 1: &quot;I can use, you know, commercial email or like mailgun or something, and, and, and, you know, have 30 different domains all warmed up and, and be firing off you know, 10,000 invites a day if I wanted to.&quot;)</li>
+<li>Status: handled on Dec 1. Dean then said &quot;obviously you guys have the secret sauce.&quot; Only bring it back if someone raises it.</li>
+<li>Overcome with: remind them that Dean himself said the learning curve on what makes a good webinar is one &quot;we&#x27;d rather not figure out ourselves.&quot; Do not repeat the Gmail or deliverability statistics from Dec 1 as facts. Ryan&#x27;s &quot;maximum 5% of the market&quot; was his own estimate; if Jeremy asks for proof, say you will send the delivery data after the call.</li>
+<li>Full story to tell: Nick Uresin, Podcast Pros. Nick is a technology and ecommerce founder with more than 20 years of experience, and he runs a software platform for Amazon sellers. He was already an experienced user of LinkedIn Sales Navigator and LinkedIn automation tools. He still says the targeting and messaging strategy was the real value of working with us. He went from his sales call to a live webinar in eight days and had qualified opportunities from the first webinar. When we interviewed him he had not closed a deal yet, so use this story for speed and for technically capable buyers, never as proof of revenue.</li>
+<li>How to deliver it: only if they say they could do it themselves. It fits Dean, who has used Seamless, ZoomInfo and HeyReach himself.</li>
+<li>Exact land line: &quot;Nick was already good with Sales Navigator and automation, the same tools Dean has used. He told us the targeting and the message were what changed things, and he was live in eight days, which is what you&#x27;d need for a January launch.&quot;</li>
+<li>Prospect link: https://quantums-institute.com/due-diligence-agencies#section-S7HoLH08fh</li>
+</ul>
+<ul>
+<li>Objection (handled, do not reopen unless raised): &quot;Calendar invites out of nowhere could hurt our brand in a small industry.&quot; (Jeremy, Nov 10)</li>
+<li>Status: mostly handled. Jeremy said after the demo that it sounded like &quot;a more manageable risk than, you know, that I had coming into the meeting.&quot; On Dec 1 Dean said Jeremy still &quot;had some concerns about like people getting turned off by having, you know, this, this meeting show up out of nowhere.&quot;</li>
+<li>Overcome with: only if Jeremy brings it up, remind him of what you showed on Nov 10: people choose whether to come, and the few who object get a short, polite explanation and are not contacted again. The Cedric conversation should already have covered it: on Dec 1 Dean said Cedric told him &quot;you might have like one or two guys a month&quot; who get their backs up, and that &quot;there doesn&#x27;t seem to be any long lasting ill will from this approach.&quot; Offer to work out the reply for complaints together during the build. No new story needed; Cedric&#x27;s story above covers it.</li>
+</ul>
+<p>If no objection is raised on timing or capability, do not volunteer them.</p>
+<h3>Story ammo for THIS close</h3>
+<p>All four stories are written out in full above, next to the objections they answer: Gene Rosendale (agencies paid regardless, the money-risk objection), Cedric Le Rouzo (proof arrives early, the exit and guarantee objection), Tejas Parikh (small senior buyer list and the need to resource it, the per-meeting and capacity objection), and Nick Uresin (do it yourself, speed to launch).</p>
+<ul>
+<li>Do not cite any client&#x27;s testimonial words as a quote on this call. None of these four has a client-voice clip available, so tell the story in your own words, as written above.</li>
+<li>The Cedric and Gene stories and links were already sent to Dean in the Nov 9 email. Jeremy may not have seen them. Ask him.</li>
+<li>Do not repeat the figures that were in the Nov 9 email about Gene (that Gene spent &quot;$160k across 4 marketing companies in the past 4 years&quot; and that within 6 months &quot;they closed &gt;$1M&quot;). The wording above, four agencies over about five years that produced about five qualified prospects and one client, is what we can support.</li>
+<li>Do not repeat the &quot;400 attendees&quot; figure. Dean relayed it from Cedric. The numbers we can stand behind from Cedric&#x27;s interview are 63, 128 and around 300.</li>
+</ul>
+<h3>Path to close</h3>
+<ul>
+<li>Before the call, by 11:45 AM MT: confirm the call is on. Dean asked yesterday to cancel it, and Ryan answered by email only. Open the e-sign agreement and read Section 5 (guarantees) and Section 3 (fees) so you can say exactly what is covered. Decide with Lloyd or the executive team whether anything beyond today&#x27;s offer can be put on the table. If nothing can, plan to say so honestly.</li>
+</ul>
+<ul>
+<li>Open the call with Jeremy, not the pitch. Thank them for the honest feedback. Tell Jeremy you have not heard from him directly since Nov 10 and you want to hear it from him. Ask: &quot;Jeremy, on Nov 10 you gave the system an 8 out of 10. Has anything changed on that?&quot; This confirms value is still settled and turns the call to structure.</li>
+</ul>
+<ul>
+<li>Clean up the math in under a minute. Say the monthly plan costs $2,997 more than paying in full over the year, that the $500 a month is identical, and that the 30% figure compares twelve months with six.</li>
+</ul>
+<ul>
+<li>Ask Jeremy to describe a structure he would sign. Questions below. Listen for whether the problem is the total, the timing of cash, or who holds the risk.</li>
+</ul>
+<ul>
+<li>Offer only what is real: the in-full or 12-payment price, the $1,000 reduction through Wed Dec 23, the 50% money-back guarantee with its meaning in dollars, and the build plus testing schedule. If Lloyd or the executive team approved something new, present it once, as a single offer, not a menu.</li>
+</ul>
+<ul>
+<li>Ask for the decision, and tie the date to what they said they want: signed in December to launch in January.</li>
+</ul>
+<ul>
+<li>If they say yes, hand off to Contract and Payment (agent d01ec68e-c6bb-4f65-9dc3-5371e84857a3) with Dean&#x27;s email, a note that the 50% money-back guarantee is included, the deal size ($16,995 in full, or $19,992 financed as 12 payments of $1,666), and the payment shape. The $19,992 principal is just under the $20,000 financing cap. If anything changes the price, check the cap again. Contract and Payment returns the share link and the Whop link for Ryan to review. Never send them without Ryan&#x27;s approval. Ryan&#x27;s follow-up goes into his Gmail drafts.</li>
+</ul>
+<ul>
+<li>If they are not ready, do not leave with &quot;we will think about it.&quot; Book a short call with Jeremy and Dean together by Friday Dec 11, ask them to say yes or no on the offer as written, and remind them the $1,000 reduction ends Wed Dec 23.</li>
+</ul>
+<h3>Questions to ask (open, in this order)</h3>
+<ul>
+<li>&quot;Jeremy, I have not heard from you directly since Nov 10. On the system itself, where are you today?&quot;</li>
+<li>&quot;When you say performance-based, what would that look like in dollars? What would you be comfortable paying before the first booked meeting, and what after?&quot;</li>
+<li>&quot;Is the issue the total, the timing of the cash, or who carries the risk if it does not work?&quot;</li>
+<li>&quot;What would an exit at month 6 protect you from that the 50% guarantee does not?&quot;</li>
+<li>&quot;What would you need to see at the end of month three to feel safe?&quot;</li>
+<li>&quot;Dean told me 10 meetings a month is more than doable. If that is true, what would feel fair?&quot;</li>
+<li>&quot;Beyond you two, does anyone else need to approve this, such as an investor, given you are raising?&quot;</li>
+<li>&quot;Dean, how many hours a week will you put into this? Tejas, one of our clients, said the biggest thing he would change is having help from the beginning.&quot;</li>
+<li>&quot;If we land on a structure that works for you both, can we get the paperwork signed this week so the build starts in December and you launch in January?&quot;</li>
+</ul>
+<h3>If / then</h3>
+<ul>
+<li>If only Dean joins and Jeremy is missing, then do not re-pitch. Ask Dean to say in his own words what Jeremy needs. Ask for a 15-minute call with Jeremy by Friday Dec 11, and tell Dean you will send a short written recap to both of them.</li>
+</ul>
+<ul>
+<li>If Jeremy says the problem is the price difference between plans, then say the in-full price is $16,995 and the monthly plan costs $2,997 more over the year, the running cost is the same, and ask which cash timing works for them. Do not discount the total unless Lloyd or the executive team has said you can.</li>
+</ul>
+<ul>
+<li>If Jeremy asks for a fee per booked meeting, then say you understand it and that it is not how the program is built today. Ask what he would pay per meeting and what total that creates at ten, twenty and thirty meetings a month. Say you will bring it to the executive team and name the day you will reply. Do not give a price.</li>
+</ul>
+<ul>
+<li>If Jeremy asks for an exit up to month 6, then ask what he would need to see by month three, say the agreement as written has no early exit, and say you will take it to the executive team and reply by a named day. Do not promise it.</li>
+</ul>
+<ul>
+<li>If Dean repeats that the guarantee is low, then agree that 10 meetings a month should be reachable. Say that is the point: it is the minimum that proves the system works, and half the program fee comes back if it does not.</li>
+</ul>
+<ul>
+<li>If Jeremy asks about the January agency model, then say what you said on Dec 1: that the company expects to change to an agency model in January or February, with $10,000 down and $5,000 a month, and that the details were still being worked out. Confirm with Lloyd that this is still current before repeating it, and do not use it as pressure.</li>
+</ul>
+<ul>
+<li>If Jeremy asks to wait until after their funding round, then ask when the money is expected and what the build start would be. Remind them the $1,000 reduction ends Wed Dec 23 and that a December start is what lets them launch in January.</li>
+</ul>
+<ul>
+<li>If the monthly plan&#x27;s credit check does not clear, then tell Contract and Payment right away. Do not suggest a different structure on the spot.</li>
+</ul>
+<ul>
+<li>If they say no, then ask what they will do instead, thank them, and keep the door open. Do not discount unprompted.</li>
+</ul>
+<ul>
+<li>If they say yes, then confirm both of them agree, say the next step is the e-sign agreement, and use step 7 above.</li>
+</ul>
+<h3>Exact next step to leave with</h3>
+<p>The best outcome is a yes, with the agreement signed and the payment done this week so the build starts in December for a January launch. Suggested wording: &quot;Can we have the agreement signed and the first payment complete by Wednesday Dec 16, so the build starts this month?&quot;</p>
+<p>If they are not ready, the fallback is a dated, specific commitment: Jeremy and Dean both join a 15-minute call by Friday Dec 11, with Ryan having brought back an answer on any structure change from the executive team, and both give a yes or no on the offer as it stands. The $1,000 reduction ends Wed Dec 23 as written in the Dec 1 email. If they clearly are not moving, ask them to say so, and ask what would have to be true for them to say yes.</p>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Amanda Greene · Call 1 · 3:30 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Amanda Greene · Tradeverifyd · Call 1 · Wednesday, Dec 9, 2026, 3:30–4:15 PM ET / 1:30–2:15 PM MT · Ryan Matsumori</b></p>
+<h3>Who she is</h3>
+<ul>
+<li>Amanda Greene is the Chief Operating Officer of Tradeverifyd. The company announced her appointment on May 28, 2026, and her LinkedIn lists the role from January 2026. (Tradeverifyd press release &quot;Tradeverifyd Names Amanda Greene Chief Operating Officer to Lead Next Phase of Scale&quot;; her LinkedIn)</li>
+<li>She is based in the Raleigh-Durham-Chapel Hill area of North Carolina. Her LinkedIn and The Org both place her there, and her GHL contact timezone is America/New_York, so the 3:30 PM ET slot is local time for her.</li>
+<li>Before Tradeverifyd she spent about five years at Airbnb leading Global Operations Strategic Planning &amp; Analysis while the company grew from $400M to $5B in revenue. She was then SVP of Operations and Customer Experience at Oyster HR, and most recently SVP of Operations at Pirate Ship, where she led a 150-person operations team and rebuilt core workflows around AI. (Tradeverifyd COO press release)</li>
+<li>She holds an MBA from Columbia Business School and a BA in History from Cornell University. (Tradeverifyd COO press release; Oyster Recovery Partnership board bio)</li>
+<li>LinkedIn: https://www.linkedin.com/in/amandasgreene</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Tradeverifyd sells an AI trade intelligence platform. Its tagline is &quot;Ask your supply chain anything&quot;: a team types a question in plain language and gets a specific answer about its suppliers. The platform checks any supplier across 200+ global data sources, maps who owns suppliers down to tier three, and assesses a supplier in about 90 seconds. (tradeverifyd.com homepage)</li>
+<li>It covers trade and compliance rules such as the U.S. forced-labor import ban (UFLPA), the EU supply-chain due diligence directive (CSDDD), OFAC and other sanctions, and the EU deforestation rule (EUDR). It is sold through a demo-gated enterprise sales motion, with quote-based subscription tiers. (tradeverifyd.com homepage FAQ; third-party pricing summaries)</li>
+<li>The company is headquartered in Bozeman, Montana, with staff in the U.S., Brazil and Canada. It took its current name when Transmute and mesur.io combined, and the legal entity is MESUR.IO, INC, established in 2016. (Tradeverifyd funding press release, May 2025; GovIntel federal contractor record)</li>
+<li>Size: about 25 to 33 employees, depending on the source. LinkedIn and Tracxn say 27, PitchBook says 25, and Revelio Labs says 33 as of June 2026. All of them show headcount down year over year in 2026. (LinkedIn company page; Tracxn; PitchBook; Revelio Labs)</li>
+<li>Funding: an $8M Series A in January 2025, then $4M more from SJF Ventures in May 2025. Total funding is reported as $12M to $16M depending on the source. In that May 2025 release the company said it grew revenue 10x year over year in 2025 and would put the new money into its go-to-market team. (Tradeverifyd funding press release, May 2025; Tracxn; PitchBook; TipRanks)</li>
+<li>Government work: 9 federal awards worth about $3.1M in total, mostly from the Department of Homeland Security, with the latest in January 2024. (GovIntel federal contractor record)</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Large enterprises, specifically their supply chain, procurement and compliance leaders. (Tradeverifyd COO press release; LinkedIn company description)</li>
+<li>The website names four industries: automotive, high tech, food and beverage, and agriculture. (tradeverifyd.com/solutions)</li>
+<li>Government agencies, including the Department of Homeland Security and U.S. Customs and Border Protection, which the company says use the platform. (Tradeverifyd funding press release, May 2025)</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Their buyers have plenty of supplier data but no straight answers. They cannot easily see who really owns the suppliers behind their suppliers, where their supply is concentrated, or when a new trade rule or sanction puts them at risk. (tradeverifyd.com homepage and About page)</li>
+<li>When a disruption, detention or compliance flag hits, they need to find safe alternative suppliers fast and have compliance evidence ready before regulators ask. (tradeverifyd.com homepage FAQ)</li>
+</ul>
+<h3>What’s interesting for this call</h3>
+<ul>
+<li>The only answer she gave on our forms is her reason for the call: &quot;booking more leads&quot; (GHL field &quot;Custom Neiche (Reason for call)&quot;). She registered for our webinar through an email invite on December 1, 2026, and booked this call from the webinar chat the same day. GHL marks Zoom_attended as No, so do not assume she watched the webinar.</li>
+<li>She is the COO, not the sales leader. The website lists Caroline Cioe as Head of Global Sales and Partnerships. Ask early whether Amanda is looking at lead generation for the whole company, working alongside Caroline, or exploring it for another reason, and who else would have to say yes.</li>
+<li>They sell a technical product to large enterprises and government through demo requests, so their buyer pool is senior and fairly narrow. The likely worry is whether senior compliance and procurement leaders will attend a webinar, not whether volume is possible.</li>
+<li>The company&#x27;s pitch is that &quot;the data exists but the answers don&#x27;t,&quot; and it is pushing its go-to-market team to grow with large enterprises. That makes lead flow a natural topic for a new COO hired &quot;to lead the next phase of scale.&quot;</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Philipp Von Schulthess, CEO and co-founder of Oxoia, a Swiss software company that sells building-energy software to municipalities, pension funds and facility managers. This is the best fit for Amanda because Oxoia, like Tradeverifyd, sells a technical product to conservative institutional buyers, and it answers &quot;my buyer is too niche, too technical, or too institutional for a webinar.&quot; Philipp filled webinars with that audience and closed the largest deal in Oxoia&#x27;s history from one of them. Bring it up if she doubts senior enterprise or government buyers will show up to a webinar. Prospect page: https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I</li>
+<li>Luke Edwards of Boss Writing and Boss Equity, a UK software-sector M&amp;A firm. He ran the same system on his own service business and on more than five software companies that were clients of Boss Equity, and revenue doubled across them. Use him if Amanda asks whether this works for software companies specifically, or worries that a technical product is too &quot;boring&quot; for webinar content. Prospect page: https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O</li>
+<li>Tejas Parikh of Akshar Business Consulting, who only wanted to talk to finance directors and CFOs and worried that senior buyers would not attend webinars. Use him if she says her market is too senior or too small for webinars and she would rather have a few real conversations than many weak leads. Prospect page: https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s</li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>She sits on the board of the Oyster Recovery Partnership, the nonprofit that restores oysters in the Chesapeake Bay, and joined its board in January 2025. (Oyster Recovery Partnership &quot;2025 Board Member Update&quot;; Oyster Recovery Partnership board bio)</li>
+<li>She has been a board member of VIAS Campus Management, an education-technology company that makes student information software for colleges, since 2023. (VIAS Campus Management newsroom, May 2023; VentureBeat, May 2023)</li>
+<li>In March 2026 she posted that she was looking forward to Venture Connect, the Durham, NC startup conference held at DPAC, the Durham Performing Arts Center. (her LinkedIn post, March 24, 2026)</li>
+</ul>
+      </div>
+    </details>
+
+    <p class="note">Prep packs for today’s confirmed calls. Expand a pack when you’re ready.</p>
+  </div>
+<script>
+    function setAll(open) {
+      document.querySelectorAll('details.pack').forEach(d => d.open = open);
+    }
+  </script>
+</body>
+</html>
+
