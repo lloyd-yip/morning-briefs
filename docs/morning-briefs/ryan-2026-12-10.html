@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Morning brief · Ryan · Thu Dec 10, 2026</title>
+<style>
+
+  :root {
+    --bg: #0f1419;
+    --card: #1a222c;
+    --border: #2a3544;
+    --text: #e8eef5;
+    --muted: #9aabbd;
+    --accent: #5b9fd4;
+    --body: #c5d4e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+    padding: 20px 14px 56px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.3rem; font-weight: 650; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 18px; }
+  button {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #1e3a55; border-color: var(--accent); }
+  .slate {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 14px;
+  }
+  .slate h2 {
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); margin: 0 0 10px;
+  }
+  .slot { padding: 12px 0; border-top: 1px solid var(--border); }
+  .slot:first-of-type { border-top: none; padding-top: 0; }
+  .slot strong { display: block; font-size: 0.98rem; margin-bottom: 0; }
+  details.pack {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    margin-bottom: 10px; overflow: hidden;
+  }
+  details.pack > summary {
+    list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.pack > summary::-webkit-details-marker { display: none; }
+  details.pack > summary::after { content: none; }
+  .expand-pill {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    color: #0f1419;
+    background: var(--accent);
+    border-radius: 999px;
+    padding: 4px 10px;
+    line-height: 1.2;
+  }
+  .expand-pill::after { content: "Expand"; }
+  details.pack[open] .expand-pill::after { content: "Collapse"; }
+  .body {
+    padding: 0 16px 16px; border-top: 1px solid var(--border);
+    color: var(--body); font-size: 0.92rem;
+  }
+  .body h3 {
+    color: var(--muted); font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.04em; margin: 14px 0 6px;
+  }
+  .body ul, .body ol { margin: 0; padding-left: 1.15rem; }
+  .body li { margin: 6px 0; }
+  .body p { margin: 6px 0; }
+  .body b { color: var(--text); }
+  .note { margin-top: 18px; color: var(--muted); font-size: 0.8rem; }
+
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Morning brief · Ryan</h1>
+      <p class="meta">Thu Dec 10, 2026 · unique dated URL · packs start collapsed</p>
+    </header>
+
+    <div class="toolbar">
+      <button class="primary" type="button" onclick="setAll(true)">Expand all</button>
+      <button type="button" onclick="setAll(false)">Collapse all</button>
+    </div>
+
+    <section class="slate">
+      <h2>Today’s slate</h2>
+      <div class="slot">
+        <strong>12:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/bABEqN1hNVjwbw43ri41">Tim Mackin</a> · Call 1 · UtelUSA</strong>
+      </div>
+      <div class="slot">
+        <strong>2:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/7xZnEtLkyKqBwRTU7oey">Brittney Murray</a> · Call 1 · Mogul Behaviour</strong>
+      </div>
+      <div class="slot">
+        <strong>3:15 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/h9kWMglnP34AMYVKYJgi">Faris Tarik</a> · Call 1 · Neuzenix LLC</strong>
+      </div>
+      <div class="slot">
+        <strong>4:30 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/J15B8NkJK4rsQgNMYvj4">Zach Anderson and Daren</a> · Call 2 · DCA Tax Planning</strong>
+      </div>
+    </section>
+
+    <details class="pack">
+      <summary><span>Tim Mackin · Call 1 · 12:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Tim Mackin · UtelUSA · Call 1 · Thu Dec 10, 2026, 12:00 PM ET · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Tim Mackin is a Founding Partner of Utel USA, which he started in 2006 with Ted Herrick (Utel USA About page; 123NET “Agent Partner Spotlight – Utel USA,” May 18, 2022).</li>
+<li>His LinkedIn lists him as Owner of Utel USA (Utility Telecom LLC), in the Detroit metropolitan area, with about 39 years of total experience (his LinkedIn profile).</li>
+<li>GHL lists his title as Owner, his city as Detroit, and the company city as Auburn Hills, Michigan. The company headquarters is at 1091 Centre Road, Auburn Hills.</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Utel USA is an independent, vendor-neutral technology advisor. It helps businesses choose, buy, and manage the technology they run on: AI, internet access, cloud, cybersecurity, software, and business phone systems (Utel USA home page and About page).</li>
+<li>They say they work for the client, not for a carrier. They compare providers, negotiate the contract, and stay the point of contact after install for changes and renewals (Utel USA About page).</li>
+<li>Their process has six steps: audit, shop, negotiate, advise, delivery, and nurture (Utel USA About page).</li>
+<li>The About page says they have done this for more than 20 years. A June 2026 company post marked 20 years in business and named people who have been there since day one (Utel USA LinkedIn, June 1, 2026).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Businesses that buy technology services and want one advisor across those lines, rather than managing a different provider for each contract (Utel USA About page).</li>
+<li>A 2022 partner spotlight lists industries they serve, including healthcare, finance, legal, non-profit, manufacturing, restaurant and entertainment, trucking, agriculture, and cities and municipalities (123NET “Agent Partner Spotlight – Utel USA,” May 18, 2022).</li>
+<li>They work with businesses across the country from the Auburn Hills headquarters (Utel USA About page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Their buyers often buy each technology service from a different provider and then have to manage every contract themselves (Utel USA About page).</li>
+<li>Utel’s pitch is one advisor who compares the market, negotiates on the client’s behalf, and stays with them after the contract is signed, including telling them when the current setup is already the right one (Utel USA About page).</li>
+</ul>
+<h3>What’s interesting for this call</h3>
+<ul>
+<li>This is booked as a QS Business Evaluation Call, so open from the public picture of Utel and let discovery fill the rest.</li>
+<li>He attended one of our Zoom webinars (series 126) and stayed about 26 minutes. The booking source on the contact is webinar chat. Ask what he took from the webinar rather than assuming he saw the whole thing.</li>
+<li>He has a VP of Sales and Marketing, Jim Pixley, and a Chief Revenue Officer, Alex Tolman, on the public team page. Ask early who else weighs in on a marketing investment (Utel USA About page).</li>
+<li>The call is at 12:00 PM ET, which is his local time in Michigan.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Luke Edwards of Boss Writing and Boss Equity. He applied the same lead-generation system to his own writing business and to more than five software companies inside Boss Equity’s client base, and revenue doubled across them. Use him if Tim says a technical or infrastructure offer is too dry for a webinar, or asks whether this transfers to a technology buyer. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O">https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O</a></li>
+<li>Philipp Von Schulthess of Oxoia, a Swiss company that sells building-energy software to municipalities, pension funds, and facility managers. He still filled webinars with that technical, institutional buyer and closed the largest deal in the company’s history off one. Use him if Tim says his buyers are too technical or too senior to attend a webinar. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I">https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>Tim posted about the 2026 Utel USA Golf Scramble: “I may not be the best golfer, but.... I definitely do know how to pick a team!” His foursome with Alex Tolman, Chuck Ward, and Mindy took 1st place, and he called it their biggest and most successful Golf Scramble yet. (his LinkedIn post, August 21, 2026)</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Brittney Murray · Call 1 · 2:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Brittney Murray · Mogul Behaviour · Call 1 · Thu Dec 10, 2026, 2:00 PM ET (11:00 AM Pacific) · Ryan Matsumori</b></p>
+<h3>Who she is</h3>
+<ul>
+<li>Brittney Murray is the CEO and Founder of Mogul Behaviour, and the team page also calls her Executive Creative and Brand Strategy Lead (Mogul Behaviour “Our Team” page).</li>
+<li>The About page calls her Founder and Chief Brand Strategist, and says she works as a speaker, strategist, and Fractional CMO (Mogul Behaviour About page).</li>
+<li>She is a native of San Diego and earned a Bachelor of Arts in Television, Film, Communications and Directing from San Diego State University. She later moved to Los Angeles (CanvasRebel, “Meet Brittney Murray,” October 19, 2023).</li>
+<li>Before the agency, she worked in television and production. She also owns Mogul Studios, a Los Angeles photography studio and event space, and hosts the “Mogul Chat” podcast (CanvasRebel, October 19, 2023).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Mogul Behaviour is a full-service branding and digital marketing agency based in Los Angeles, with operations in Accra. It describes itself as brand strategy and media, combining creative craft, business architecture, and market intelligence (Mogul Behaviour About page).</li>
+<li>Public services include brand strategy and identity, website design, digital marketing and SEO, AI visibility, public relations, streaming TV and CTV ads, experiential marketing, and fractional CMO leadership (Mogul Behaviour site navigation).</li>
+<li>The business started as a subscription box for entrepreneurs and grew into a full-service agency (Mogul Behaviour About page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Founders, corporations, sports organizations, public agencies, and nonprofits (Mogul Behaviour About page).</li>
+<li>They say they work across North America, Europe, and Africa, and that they are fluent in sports, entertainment, and commerce (Mogul Behaviour About page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Brittney started the company because she kept meeting leaders whose brands did not reflect the caliber of their work (Mogul Behaviour About page).</li>
+<li>The agency’s own story is that most agencies sell one piece, such as a logo, a website, or an ad buy, and leave the client to connect the rest. Mogul positions itself as the partner that holds brand strategy, design, press, and media buying together (Mogul Behaviour About page).</li>
+</ul>
+<h3>What’s interesting for this call</h3>
+<ul>
+<li>She registered for our webinar on Dec 8, 2026, and booked this call from the webinar chat. Her GHL “Zoom attended” field says No, so ask what she saw rather than assuming she watched it.</li>
+<li>On the booking form, her reason for the call is “booking more leads.” She picked “3-10K” for deal size per year and answered Yes to “interested in AI automation.”</li>
+<li>She is in Pacific time. The call is 2:00 PM ET, which is 11:00 AM for her.</li>
+<li>She offers fractional CMO work herself, so she already sells marketing leadership. Ask how she gets her own clients today, and whether the lead problem is for Mogul Behaviour or for a client.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Felix Petzel of Panda Media, who ran a social-selling agency and still found two things he had not seen. He cut a manual outbound team down to one VA, and his deal size moved from about 10,000 EUR retainers to 25,000 to 40,000 EUR transformation engagements. Use him if Brittney says she already knows lead generation because she sells marketing. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH">https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH</a></li>
+<li>Sheila Kloefkorn of KEO Marketing, a fractional CMO plus agency team selling a high-ticket retainer to CEOs. Across two consecutive runs, invite-to-registration was about 3.1 to 3.2 percent and registration-to-attendance was about 42 to 43 percent. Use her if Brittney talks about fractional CMO work or selling senior marketing leadership. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies">https://quantums-institute.com/due-diligence-agencies</a></li>
+<li>Jean Tang of MarketSmiths Content Strategists, a content agency selling to marketing buyers. Three consecutive events held a roughly 47 percent show rate on a cold-invite audience. Use her if Brittney doubts that a services or agency offer can fill a webinar from cold invites. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies">https://quantums-institute.com/due-diligence-agencies</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>She grew up in a military officer household and says that is where the importance of hard work was instilled in her. (Voyage LA, “Meet Brittney Murray of Mogul Behaviour &amp; Party and Petal,” January 13, 2020)</li>
+<li>She has been a mentor for foster youth, and she co-founded a wedding and events business called Party and Petal with her mom. (Voyage LA, January 13, 2020)</li>
+<li>She is an active member of Alpha Kappa Alpha Sorority, Incorporated, and has held regional and chapter leadership roles. She is also a photographer. (CanvasRebel, “Meet Brittney Murray,” October 19, 2023)</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Faris Tarik · Call 1 · 3:15 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Faris Tarik · Neuzenix LLC · Call 1 · Thu Dec 10, 2026, 3:15 PM ET (2:15 AM Fri Dec 11, Dhaka) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>The booking name is Faris Tarik. His LinkedIn and Behance name is Md Tarikuzzaman, Founder and CEO of Neuzenix (his LinkedIn profile; Behance profile).</li>
+<li>LinkedIn places him in Dhaka, Bangladesh. Behance lists Neuzenix LLC in Albuquerque, New Mexico. The company About page says Neuzenix was founded in 2024 and is headquartered in Albuquerque (Neuzenix About page).</li>
+<li>His LinkedIn headline says he helps small and mid-sized businesses scale with AI Employees, an AI Client Acquisition Engine, and AI Growth Websites (his LinkedIn profile).</li>
+<li>Earlier roles named on LinkedIn include CEO at Web Solution Hub, Head of Business Development at CODE Perfect Inc., and IT Manager at Green Dot Ltd. Behance also lists digital web agency work in Dhaka (his LinkedIn post, September 15, 2025; Behance).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Neuzenix installs AI systems inside local service businesses. The systems answer calls, reply to messages, book the job, and bring back past customers, without adding headcount (Neuzenix About page).</li>
+<li>Their line is “We don’t sell marketing. We sell math.” They say they measure booked jobs, recovered revenue, and captured calls, not impressions (Neuzenix About page).</li>
+<li>The About page lists markets as the US, UK, Canada, and Australia, and says clients are local service businesses with about $500K to $8M in annual revenue (Neuzenix About page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Local service businesses. The About page gives examples of a dental practice, an HVAC company, and a law firm that miss calls or follow-ups (Neuzenix About page).</li>
+<li>A November 2026 LinkedIn post is aimed at home service owners, including HVAC and plumbing, and says the problem is the phone, not marketing (his LinkedIn post, November 2, 2026).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Their buyers get leads from calls, web forms, Instagram, SMS, chat, and referrals, and then lose them to voicemail, slow follow-up, and forgotten past customers (Neuzenix About page).</li>
+<li>Neuzenix’s offer is an AI employee that answers every call, replies quickly, books the appointment, and reactivates past customers (Neuzenix home page and About page).</li>
+</ul>
+<h3>What’s interesting for this call</h3>
+<ul>
+<li>He registered for our webinar on Dec 1, 2026, and booked this call from the webinar chat. His GHL “Zoom attended” field says No, so ask what he saw of the webinar.</li>
+<li>On the booking form, his reason for the call is “booking more leads.” He picked “&lt;3K” for deal size per year and answered Yes to “interested in AI automation.”</li>
+<li>He sells an AI system that answers leads. He may see himself as someone who already solves lead capture, so ask whether he wants more clients for Neuzenix, and how he gets them today.</li>
+<li>The call is 3:15 PM ET. In Dhaka that is 2:15 AM on Friday, Dec 11. If he is joining from Bangladesh, it is the middle of the night for him. Confirm where he is before you comment on the hour.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Felix Petzel of Panda Media, who already ran a lead-generation agency and still bought the system. He later ran it on about an hour a week and moved from about 10,000 EUR retainers to 25,000 to 40,000 EUR engagements. Use him if Faris says he already builds AI or lead systems for clients, so there is nothing new here. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH">https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH</a></li>
+<li>Luke Edwards of Boss Writing and Boss Equity. He used the same system on his own service business and on more than five software companies, and revenue doubled across them. Use him if Faris asks whether a webinar system works for a technical AI offer. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O">https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O</a></li>
+</ul>
+      </div>
+    </details>
+
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+    <details class="pack">
+      <summary><span>Zach Anderson and Daren · Call 2 · 4:30 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<div class="unlocked-banner" style="background:#b91c1c;color:#fff;font-weight:700;padding:10px 14px;border-radius:8px;margin:12px 0 4px;border:2px solid #7f1d1d;">UNLOCKED DRAFT: not yet reviewed and locked by the closer. Lock with your Wingman before the call.</div>
+<p><b>Zach Anderson and Daren Anderson · DCA Tax Planning · Call 2 (Custom Demo) · Thu Dec 10, 4:30 PM ET (2:30 PM Arizona, 1:30 PM Pacific) · Ryan</b></p>
+<h3>From Call 1</h3>
+<ul>
+<li>Where they are / what stuck: DCA Tax Planning does about $1.6 million this year, up about 30%, and adds three or four clients a month. The average client pays about $11,000 to $15,000 a year, and almost nobody leaves. They have five client account managers, Zach on marketing, and Daren on the complicated one-off clients. Zach&#x27;s value line is &quot;pay us 14 grand a year, we&#x27;re going to save you 35 grand a year.&quot;</li>
+<li>Emotional state / urgency (from Call 1):</li>
+<li>How they feel: Daren is friendly, analytical, and cautious. He said &quot;that sounds like a great system&quot; and in the same breath said they would &quot;just want to evaluate it.&quot; Zach is the warmer one: &quot;Yeah, no, I really like that.&quot; The call ended rushed because Zach had a hard stop.</li>
+<li>Goals they want but can&#x27;t hit yet: about four new clients a month and about 30% growth again next year. Zach said Daren&#x27;s real goal is to retire sooner, and &quot;if it doubled or tripled, he&#x27;d probably be confident that he could retire well.&quot; Daren said &quot;maybe we could, should have bigger ambitions here.&quot;</li>
+<li>Why it matters to them: a lot of the firm&#x27;s value sits in Daren himself, so the business is not yet worth enough for him to feel safe stepping back.</li>
+<li>What is holding them back: there is no pain on acquisition today. Daren said they are on target and that 30% growth &quot;seems like we would just get that by email.&quot; Past marketing &quot;just wasn&#x27;t worth the spend,&quot; and Zach said LinkedIn &quot;tended to work better years ago.&quot;</li>
+<li>Consequence if nothing changes: steady growth around 30%, but a retirement date that depends on Daren staying in the business.</li>
+<li>Fears that will show up in the decision: cost per new client (Daren aims to stay under $1,000), whether three or four extra clients a month is worth it at this scale, and hiring and training. Daren also does not want a flood of inbound phone calls.</li>
+<li>Objections still open: cost against results, &quot;we can get 30% from email and referrals anyway,&quot; capacity and hiring, and past marketing that did not pay off.</li>
+<li>Who&#x27;s joining Call 2: Daren (founder and owner) and Zach (marketing, likely champion), with Ryan.</li>
+<li>What we promised to walk: Ryan said the demo would cover the customized strategy, ROI estimates, hours, and finances. He also said he would send the calendar invite, the webinar, the team, case studies and testimonials, and third-party reviews. He said he would send testimonials, including &quot;a guy who spent 160 grand across four companies and did a million in six months.&quot; The follow-up email is drafted in Ryan&#x27;s Gmail and has not been sent yet.</li>
+</ul>
+<h3>Who / Business / Buyers / Problem (refresh only)</h3>
+<ul>
+<li>Who / business / who buys / problem: DCA Tax Planning was started by Daren (first client around 2020) and sells year-round tax planning to business owners, plus realtors. Clients meet with their account manager four times a year. The problem for their buyers is that tax is only dealt with at filing time, so they overpay.</li>
+<li>Company goals / dream state (from Call 1): about four new clients a month now, roughly 30% growth again next year, and a firm that is worth enough for Daren to retire without worry. Zach also wants to test a second business licensing owners&#x27; operational data.</li>
+<li>ICP dream state (what THEIR buyers want): to keep more of the profit they earn. Zach&#x27;s framing is paying about $14,000 a year to save about $35,000 to $45,000.</li>
+</ul>
+<h3>What&#x27;s interesting for THIS Call 2</h3>
+<ul>
+<li>Two different decision lenses are in the room. Daren is the owner, watches cost per client, and is thinking about retirement. Zach is paid mostly on commission and wants more meetings on his calendar. Speak to Daren&#x27;s cost and exit questions and Zach&#x27;s meetings, and ask each of them what a yes needs to look like.</li>
+<li>Ryan already told them on tape that if they can hit 30% growth with the people they have, there is &quot;zero reason to work with us at this stage.&quot; So this demo is not about whether they could grow without us. It is about doubling or tripling the pace so Daren can retire.</li>
+<li>They know the price already: $20,000 one time, $17,000 if they start in December, plus $800 a month starting month one. The demo should show what they get for it, not reopen the price.</li>
+<li>Zach floated licensing data from owners and running two videos for two audiences. Ryan said one vertical first, then add a second once the system is built. Hold that line.</li>
+<li>Zach does not remember much of the webinar. Show the motion simply: the invite is a low-risk calendar invitation to a webinar, not a cold sales meeting.</li>
+</ul>
+<h3>Deep TAM</h3>
+<ul>
+<li>ICP parameters (plain English): US owners, founders, CEOs, presidents, managing partners, and members of small companies with 1 to 100 employees and at least $500,000 in revenue, plus real estate brokers and agents. Zach said the core client makes about $150,000 to a few hundred thousand or more in profit. Revenue of $500,000 or more is our stand-in for that, since profit cannot be searched.</li>
+<li>Ideal ICP (tight, who they said they want most): business owners making about $150,000 or more in profit, plus the realtors Zach already cold-calls. We have not counted this tight slice separately, so offer to narrow the list live on the demo.</li>
+<li>Broadest honest TAM (largest possible still real, campaign headline): about 109,900 people in our Apollo search on the Deal Forge. A wider set of adjacent titles reaches about 340,000, but it includes looser matches, so do not quote it as the headline.</li>
+<li>How we got the number: Apollo, filtering by title, company size, revenue, and US location, then counting the people. An AI estimate of about 241,000 was also generated, and we did not use it because Apollo&#x27;s count is the one we can back up.</li>
+<li>What we widened (if thin): &quot;they said&quot; is business owners making $150,000 or more in profit and the realtors. &quot;We added&quot; is the owner and executive titles, the 1 to 100 employee range, the $500,000 revenue floor, and the real estate agents lane.</li>
+<li>Check vs Call 1: Ryan said the first send is 30,000 calendar invites a month, later about 50,000 per webinar twice a month. Arithmetic: 30,000 a month uses the 109,900 list in about three and a half months. At 100,000 invites a month the list is used up in about a month. Be honest that a bigger send needs the adjacent titles and the real estate lane, and that the list is refreshed and rotated in the build.</li>
+<li>Too small?: No for the first months. 109,900 comfortably covers 30,000 a month. It gets tight only if they scale to 100,000 or more a month, and the wider titles solve that.</li>
+</ul>
+<h3>Offer / value-prop read</h3>
+<ul>
+<li>What&#x27;s sharp (easy to invite on): a clear return. Zach&#x27;s own line is paying about $14,000 to save $35,000 or more, so the buyer&#x27;s math works. Their average client is worth about $11,000 to $15,000 a year with very low attrition, so every new client is worth far more than one year of fees.</li>
+<li>What&#x27;s fuzzy or weak (closer must know): &quot;$150,000 in profit&quot; is hard to see in an invite, so the webinar has to qualify that early. Zach warned that people who accept LinkedIn invites are often new businesses not making money, so they would not owe tax. The savings figure also differs across sources: the website says an average of about $27,000 and Zach said $35,000 to $45,000. Pick the number Zach can prove and use that one.</li>
+<li>Positioning line for the webinar if we pick today: &quot;How business owners can legally cut their tax bill before year end, and how to plan it instead of just filing it.&quot;</li>
+</ul>
+<h3>Webinar strategy</h3>
+<ul>
+<li>Core problem lane (one, not five): business owners overpay tax because it is handled once a year at filing, when it is too late to change anything.</li>
+<li>Who we invite first, then next: Ideal first (owners with about $150,000 or more in profit), then the wider honest list (more owner and executive titles, then real estate brokers and agents). Keep data licensing for later, after this first webinar works.</li>
+<li>Story arc (THEIR webinar to THEIR audience):</li>
+<li>Hook: you may be paying tens of thousands more in tax than you have to.</li>
+<li>Problem: most owners only talk tax once a year, after the year is done.</li>
+<li>Proof: a real example from DCA&#x27;s own client work. Zach picks one he can stand behind.</li>
+<li>Offer: a free tax savings strategy session with DCA.</li>
+<li>Easy call to action: book a meeting on Zach&#x27;s calendar during the webinar, only if you make about $150,000 or more in profit.</li>
+<li>Copy / talk-track beats:</li>
+<li>&quot;Tax planning, not tax filing.&quot;</li>
+<li>One short client story with a documented saving.</li>
+<li>A clear qualifier: this is for owners who make about $150,000 or more in profit.</li>
+<li>A reason to act now: planning only works before Dec 31 each year.</li>
+<li>Cadence: one topic, test it, then adjust. Ryan said two webinars a month at steady state.</li>
+<li>Deal Forge for this demo (Zach and Daren): <a href="https://deal-forge-angel.onrender.com/5c08f277-bf85-4483-9a18-d7a41f8db702/how-it-works">https://deal-forge-angel.onrender.com/5c08f277-bf85-4483-9a18-d7a41f8db702/how-it-works</a></li>
+<li>Deal Forge editor link, INTERNAL ONLY, never send to the prospect: <a href="https://deal-forge-angel.onrender.com/5c08f277-bf85-4483-9a18-d7a41f8db702/how-it-works?edit=true">https://deal-forge-angel.onrender.com/5c08f277-bf85-4483-9a18-d7a41f8db702/how-it-works?edit=true</a></li>
+</ul>
+<h3>Best case studies for THIS Call 2</h3>
+<p>1. Ken Baron and Rory Zipper, ZEA Financial. A financial planning firm in a regulated field, like a tax firm. Before us they paid for cold callers, lead lists, LinkedIn lists, and $13,000 dinner seminars. They went from two or three new-client meetings a month to 87 booked calls from March to November 2025, about 9.7 a month. Rory said monthly revenue rose from about $20,000 to $25,000 up to about $60,000 to $65,000. They invested &quot;20,000 plus,&quot; and Rory said they made it back ten times in about eight months. Ken said it took a bit longer, so say &quot;Rory says&quot; and do not state it as fact. Bring it up when Daren says earlier marketing was not worth the spend. Link: https://quantums-institute.com/due-diligence-consultingandprofessional</p>
+<p>2. Gene Rosendale, Advocate Advisors. An M&amp;A advisor who spent five years and four marketing firms at $36,000 to $48,000 a year and got five qualified prospects and one client. Then he booked 62 calls in eight months with us, about 7.8 a month. His lead flow grew faster than his team could handle, so he added partner firms and referral arrangements. Bring it up for the capacity and hiring question: more calls arrived than his team could take, and the fix was partners. Do not quote his projected commission. Link: https://quantums-institute.com/due-diligence-consultingandprofessional#section-LWwnpIIvtM</p>
+<p>3. Cedric Le Rouzo, Cinnamon Consulting. He sells software partner programs and has worked with Minit, which Microsoft acquired. In his own telling, his first webinar had 63 attendees and 16 qualified sales calls, and his second had 128 attendees and 50 sales calls. A $250,000 deal closed from the first webinar. Bring it up for Daren&#x27;s cost and scale questions: small early webinars, then the numbers grew. Use his webinar numbers only. Do not use the $3 million to $6 million revenue claim, which belongs to Minit. Do not say the exit story is about Cedric&#x27;s own firm. Link: https://quantums-institute.com/due-diligence-software#section-q7lxhXlRS_J</p>
+<h3>Decision / stakeholder map</h3>
+<ul>
+<li>Who&#x27;s in the room / who signs / what each cares about: Daren is the owner and the decision maker. He cares about cost per client, capacity, and being able to retire. Zach runs marketing, is the likely champion, and cares about more booked meetings and his commission. Ask both directly what would need to be true to say yes.</li>
+<li>Landmines from Call 1:</li>
+<li>Ryan said the system gets cost per client &quot;down to like less than 100.&quot; Nothing backed that up on the call. Do not repeat it. Use the arithmetic below instead.</li>
+<li>Arithmetic you can show (from what they and Ryan said, not a promise): year one is $17,000 plus 12 months of $800, which is $26,600. At three new clients a month for twelve months that is about $740 per client, and at six a month about $370. This covers our fee only, not Zach&#x27;s time or commissions. Daren&#x27;s target is under $1,000.</li>
+<li>Ryan said &quot;three to six&quot; and also &quot;two to six&quot; clients a month on the tape. Pick one and call it Ryan&#x27;s estimate. Do not promise it.</li>
+<li>Ryan mentioned guarantees without giving any terms. If you offer one now, use only the locked template wording.</li>
+<li>Daren said total client acquisition spend was about $115,000, mostly Zach&#x27;s commissions, then said he may have misspoken. Do not use that number.</li>
+<li>The $3,000 December discount was stated without an end date. Check with the team before you give them a deadline.</li>
+<li>Ryan said he would send &quot;a guy who spent 160 grand across four companies and did a million in six months.&quot; That client is not in our case-study records, so do not name or send him until the team confirms who it is.</li>
+<li>Capacity math (their numbers): five account managers at 30 to 40 clients each, and Daren said AI may add 30 to 50% more capacity. Thirty-six extra clients a year is about seven more per account manager, so capacity looks possible without hiring, but let Daren say it.</li>
+<li>Telma Landhorian (a year-round tax planner who signed this week) has no results yet. Do not use her as a result story.</li>
+</ul>
+<h3>If this is a go (path to the agreement)</h3>
+<ul>
+<li>Ask Daren and Zach whether it is a yes, and what would still need to be true if not. Tie your answer to their words: cost under $1,000 per client, and a path toward Daren retiring.</li>
+<li>Decide the payment shape: $17,000 in full with the December discount, or a 12-month option. Say one exact monthly number on the call.</li>
+<li>Hand off to Contract and Payment after a verbal yes, with Daren&#x27;s email, whether a money-back guarantee applies (yes or no), the deal size, and the payment shape. They return links for your review only. Do not send them until you approve.</li>
+<li>If they ask for more time, set the date for Call 3 and send the testimonials and reviews Ryan promised.</li>
+</ul>
+      </div>
+    </details>
+
+    <p class="note">Prep packs for today’s confirmed calls. Expand a pack when you’re ready.</p>
+  </div>
+<script>
+    function setAll(open) {
+      document.querySelectorAll('details.pack').forEach(d => d.open = open);
+    }
+  </script>
+</body>
+</html>
