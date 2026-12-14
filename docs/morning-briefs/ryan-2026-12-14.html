@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Morning brief · Ryan · Mon Dec 14, 2026</title>
+<style>
+
+  :root {
+    --bg: #0f1419;
+    --card: #1a222c;
+    --border: #2a3544;
+    --text: #e8eef5;
+    --muted: #9aabbd;
+    --accent: #5b9fd4;
+    --body: #c5d4e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+    padding: 20px 14px 56px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.3rem; font-weight: 650; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 18px; }
+  button {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #1e3a55; border-color: var(--accent); }
+  .slate {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 14px;
+  }
+  .slate h2 {
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); margin: 0 0 10px;
+  }
+  .slot { padding: 12px 0; border-top: 1px solid var(--border); }
+  .slot:first-of-type { border-top: none; padding-top: 0; }
+  .slot strong { display: block; font-size: 0.98rem; margin-bottom: 0; }
+  details.pack {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    margin-bottom: 10px; overflow: hidden;
+  }
+  details.pack > summary {
+    list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.pack > summary::-webkit-details-marker { display: none; }
+  details.pack > summary::after { content: none; }
+  .expand-pill {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    color: #0f1419;
+    background: var(--accent);
+    border-radius: 999px;
+    padding: 4px 10px;
+    line-height: 1.2;
+  }
+  .expand-pill::after { content: "Expand"; }
+  details.pack[open] .expand-pill::after { content: "Collapse"; }
+  .body {
+    padding: 0 16px 16px; border-top: 1px solid var(--border);
+    color: var(--body); font-size: 0.92rem;
+  }
+  .body h3 {
+    color: var(--muted); font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.04em; margin: 14px 0 6px;
+  }
+  .body ul, .body ol { margin: 0; padding-left: 1.15rem; }
+  .body li { margin: 6px 0; }
+  .body p { margin: 6px 0; }
+  .body b { color: var(--text); }
+  .note { margin-top: 18px; color: var(--muted); font-size: 0.8rem; }
+
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Morning brief · Ryan</h1>
+      <p class="meta">Mon Dec 14, 2026 · unique dated URL · packs start collapsed</p>
+    </header>
+
+    <div class="toolbar">
+      <button class="primary" type="button" onclick="setAll(true)">Expand all</button>
+      <button type="button" onclick="setAll(false)">Collapse all</button>
+    </div>
+
+    <section class="slate">
+      <h2>Today’s slate</h2>
+      <div class="slot">
+        <strong>12:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/cpyFVqP6TAWCGzGacp5Q">Anthony Jones</a> · Call 1 · Anthony Jones Consulting</strong>
+      </div>
+      <div class="slot">
+        <strong>1:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/8NgLQPtpiGjLCG0w5nk8">Asif</a> · Call 1 · Iris Labs</strong>
+      </div>
+      <div class="slot">
+        <strong>3:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/NQ4vVYYaVYt1f8N74jMN">Craig Cooper</a> · Call 1 · Common Sense Revenue</strong>
+      </div>
+      <div class="slot">
+        <strong>4:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/CIZmbXBKeclTaQfB8l7m">Douglas Lundrigan</a> · Call 1 · Pulse AI</strong>
+      </div>
+    </section>
+
+    <details class="pack">
+      <summary><span>Anthony Jones · Call 1 · 12:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Anthony Jones · Anthony Jones Consulting · Call 1 · Mon Dec 14, 2026, 12:00 PM ET (11:00 AM Central) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Anthony Jones runs Anthony Jones Consulting, a LinkedIn personal-branding and consulting firm that he launched after leaving the nonprofit world (Anthony Jones Consulting About page).</li>
+<li>For nearly 20 years before that, he led a team of digital marketers and online fundraisers at Ducks Unlimited, the world's largest wetland conservation organization (Anthony Jones Consulting About page).</li>
+<li>GHL lists his title as Owner, his city as Memphis, Tennessee, and the company address in Olive Branch, Mississippi. His LinkedIn profile is linked on the contact record (GHL Apollo enrichment).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>The firm helps people turn LinkedIn into a growth engine: building a personal brand, generating leads, and growing visibility (Anthony Jones Consulting home page).</li>
+<li>For individuals, he offers coaching, monthly support, and done-for-you content. For companies, he offers employee brand programs, executive content creation, and custom LinkedIn trainings (Anthony Jones Consulting home page).</li>
+<li>He also speaks at events. Client testimonials name keynotes and sessions for nonprofit leaders, insurance brokers, and a global nonprofit summit (Anthony Jones Consulting Testimonials page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Nonprofit consultants, business owners, and sales reps who want to build a personal brand and attract leads on LinkedIn (Anthony Jones Consulting About page).</li>
+<li>In his own words, he mostly works with nonprofit consultants because he knows their world and their clients (his LinkedIn post, "So, there are some things you should probably know about me").</li>
+<li>Company clients are leadership teams that want their executives and employees to be seen as trusted voices in their industry (Anthony Jones Consulting home page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>B2B leaders on LinkedIn are flooded with cold, impersonal sales pitches, so they have become jaded and want real insight from people they trust (Anthony Jones Consulting home page).</li>
+<li>His clients often know LinkedIn could grow their business, but they lack the right strategy, or the time to do it themselves (Anthony Jones Consulting home page).</li>
+</ul>
+<h3>What&#x27;s interesting for this call</h3>
+<ul>
+<li>This is booked on the QS Business Evaluation Call calendar, and GHL lists it as his confirmed first sales call. Open from the public picture of his firm and let discovery fill the rest.</li>
+<li>He was invited to our webinar series 168 on Nov 25, 2026, and he booked this call on Dec 1, 2026 (GHL contact fields).</li>
+<li>He built his own business on inbound LinkedIn content. His About page says that by 2021 he had more leads than he could handle, all without any cold outreach. So ask how he gets clients today, and what changed.</li>
+<li>He is in Central time. The call is 12:00 PM ET, which is 11:00 AM for him.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Felix Petzel of Panda Media ran a B2B LinkedIn marketing and social-selling agency for a living, knew every workflow and tool, and still found two things he had not seen. Use him if Anthony says he already knows LinkedIn and lead generation, so there is nothing new here. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH">https://quantums-institute.com/due-diligence-agencies#section-rpq6S3zvMtH</a></li>
+<li>Shamayah Sarrucco of Leadership Mastery is a long-time LinkedIn strategist, consultant, and speaker who had used LinkedIn successfully for years before working with us, and still found lift she was not using. Use her if Anthony sees himself as the LinkedIn expert in the room. Proof page: <a href="https://quantums-institute.com/due-diligence-agencies#section-eRTUWrUe7CV">https://quantums-institute.com/due-diligence-agencies#section-eRTUWrUe7CV</a></li>
+<li>Forrest Dombrow of Profitable By Design is a sales consultant and highly rated speaker who still was not getting the leads he wanted from speaking. His webinars booked 63 calls in five months, and he later limited invites to hold a steady 7 to 10 calls a month. Use him if Anthony talks about speaking gigs or inbound content as his main lead source. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-twtCclsfCG">https://quantums-institute.com/due-diligence-consultingandprofessional#section-twtCclsfCG</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>He has hunted since he was a kid going out with his dad in the 80s, and he posted a short video on how hunting has changed since then. (his LinkedIn post "Hunting has changed A LOT since I started going with my Dad back in the 80's")</li>
+<li>He loves to hunt, fish, and spend time outdoors with his dad and his boys. (his LinkedIn post, "So, there are some things you should probably know about me")</li>
+<li>He runs a LinkedIn growth community called Brandwagon. (his LinkedIn post, "So, there are some things you should probably know about me")</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Asif · Call 1 · 1:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Asif · Iris Labs · Call 1 · Mon Dec 14, 2026, 1:00 PM ET (12:00 PM Central) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>The booking only gives the first name Asif, with the email asif@irislabs.co. The public founder of Iris Labs is Asif Habib, whose personal site says he is currently establishing Iris Labs (asif.ai). The Iris Labs phone number also matches the number listed for Asif Habib on the OPEN Austin chapter site, so it is very likely the same person. Confirm his full name on the call.</li>
+<li>Asif Habib describes himself as a Chief Architect for AI platforms and a fractional CTO, with earlier roles at PayPal, Samsung, and Verizon Labs (his LinkedIn headline; asif.ai).</li>
+<li>Iris Labs is based in Austin, Texas, at 11801 Domain Blvd (Iris Labs home page). GHL shows his timezone as Central.</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Iris Labs calls itself an AI-first innovation partner. It does AI strategy, architecture, and production systems, designed, built, and deployed end to end (Iris Labs home page).</li>
+<li>Its services include AI strategy, fractional AI leadership (Head of AI, fractional CTO), AI engineering, AI governance and compliance, AI agents and automation, and executive training (Iris Labs home page).</li>
+<li>It also builds its own products. Its first product, AICFOAgent, is in trials, and it runs an executive program called the AI Leadership Lab (Iris Labs home page; AI Leadership Lab page).</li>
+<li>The home page says it has supported 21+ companies and created $13M in business value. Those are the company's own claims.</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Companies that want to build production AI, from startups to large enterprises. The home page lists work for a Fortune 500 retailer, a Series B fintech, healthcare systems, a SaaS platform, and a media company (Iris Labs home page).</li>
+<li>The AI Leadership Lab is built for CFOs, CEOs, CIOs, CROs, CMOs, VPs, and Directors (AI Leadership Lab page).</li>
+<li>Its careers page also shows client work placed in places like Dubai and Doha, so some engagements reach beyond the US (Iris Labs Careers page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Companies want to use AI but do not know what to build first, lack senior AI leadership, or struggle to get AI systems working reliably in production (Iris Labs home page, services descriptions).</li>
+<li>Leaders also need to learn how to evaluate, fund, govern, and ship AI inside their organizations, which is what the executive program targets (Iris Labs home page, Academy section).</li>
+</ul>
+<h3>What&#x27;s interesting for this call</h3>
+<ul>
+<li>This is booked as a QS Business Evaluation Call, and GHL lists it as his confirmed first sales call. He registered for webinar series 169 and booked this call from the webinar chat on Dec 8, 2026.</li>
+<li>He also has a second Business Evaluation Call booked for Thu Dec 17 at 3:30 PM ET. Ask him about it early so the two bookings do not turn into confusion.</li>
+<li>Iris Labs sells AI strategy and AI leadership, and it is hiring growth interns to help with marketing and lead generation (Iris Labs Careers page). Ask how they win clients today.</li>
+<li>He is in Central time. The call is 1:00 PM ET, which is 12:00 PM for him.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Philipp Von Schulthess of Oxoia, a Swiss company that sells building-energy software to municipalities, pension funds, and facility managers. He still filled webinars with that technical, institutional buyer and closed the largest deal in the company's history off one. Use him if Asif says his buyers are too technical or too senior to attend a webinar. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I">https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I</a></li>
+<li>Luke Edwards of Boss Writing and Boss Equity. He ran the same lead-generation system on his own service business and on more than five software companies inside Boss Equity's client base, and revenue doubled across them. Use him if Asif asks whether a webinar system works for a technical or AI offer. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O">https://quantums-institute.com/due-diligence-software#section-vsjNPfqiE6O</a></li>
+<li>Greg Smart of 500 More, a UK software development agency. His first webinar flopped, and the fix was repositioning the offer and broadening the niche, not buying more traffic. Use him if Asif worries that a first webinar could fail, or suspects case studies only show winners. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-MsEQ7tmS_iS">https://quantums-institute.com/due-diligence-software#section-MsEQ7tmS_iS</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>He has served as President of OPEN Austin, a chapter of a network for Pakistani professionals, students, and entrepreneurs in Austin, since 2024. (OPEN Austin About Us page)</li>
+<li>His personal site lists his guiding values as "Live well. Be good. Love family. Learn. Grow. Serve." (asif.ai)</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Craig Cooper · Call 1 · 3:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Craig Cooper · Common Sense Revenue · Call 1 · Mon Dec 14, 2026, 3:00 PM ET (12:00 PM Pacific) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Craig Cooper is the Founder and CEO of Common Sense Revenue (Common Sense Revenue "Get REAL Laser Coaching" page).</li>
+<li>He brings 30+ years of commercial sales experience, 22+ years of business operations, and 15+ years of entrepreneurship (Common Sense Revenue "Get REAL Laser Coaching" page).</li>
+<li>He co-founded Pinx Catering with his wife, Pinky, after they won the San Francisco Street Food Festival in 2011 (Broadly Q&amp;A, "Pinx Catering Customer Story," October 2016). He is based in the San Francisco Bay Area, and the company address is in San Leandro, California.</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Common Sense Revenue is a small business coaching firm. Its headline promise is to transform small business ownership from "Solo-Preneur" to "Owning Business," through insight, strategy, tactics, and systems (Common Sense Revenue home page).</li>
+<li>It offers a free audit, a Cash Flow Opportunities Analysis, and one-on-one "Get REAL Laser Coaching" with Craig, sold as unlimited 15-minute sessions for one year at $997 (Common Sense Revenue home page and Laser Coaching page).</li>
+<li>The site says the catering business grew to 45+ employees and had multiple seven-figure years (Common Sense Revenue home page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Small business owners whose business depends totally on them, and who started their business to build wealth and have more time (Common Sense Revenue home page).</li>
+<li>Owners whose business is "not making money," who want practical lessons from someone who has run a business, rather than business theory (Common Sense Revenue home page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Many owners built a job for themselves instead of a business. The business depends on them, takes their time, and does not give them the freedom or wealth they started it for (Common Sense Revenue home page).</li>
+<li>Craig's pitch is that the common-sense systems that grew his own catering business can help other owners get there too (Common Sense Revenue home page).</li>
+</ul>
+<h3>What&#x27;s interesting for this call</h3>
+<ul>
+<li>This is booked on the QS Business Growth Roadmap Call calendar. It is still his first sales call with us, and GHL lists it as his confirmed first sales call.</li>
+<li>He registered for webinar series 169 and booked this call from the webinar chat on Dec 8, 2026. On the booking form he picked "10-25K" for deal size per year and answered Yes to "interested in AI automation."</li>
+<li>He is in Pacific time. The call is 3:00 PM ET, which is 12:00 PM for him.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Forrest Dombrow of Profitable By Design runs a consulting and coaching firm for B2B service companies. Before us he had almost no booked calls, just a referral here or there. His webinars booked 63 calls in five months, and he later limited invites to hold a steady 7 to 10 calls a month. Use him if Craig relies on referrals or his own reputation to find coaching clients. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-twtCclsfCG">https://quantums-institute.com/due-diligence-consultingandprofessional#section-twtCclsfCG</a></li>
+<li>Daniel White of Sleep Better Live Better is a solo health coach. His revenue more than tripled within the first two to three months of applying the system. Use him if Craig asks whether this works for a small coaching business, or how fast it works. Proof page: <a href="https://quantums-institute.com/due-diigence-coachingandtraining#section-N0ZYY1SSs71">https://quantums-institute.com/due-diigence-coachingandtraining#section-N0ZYY1SSs71</a></li>
+<li>Lynn Rousseau of The Conscious Leader has run her executive and team coaching firm for 23 years, mostly on referrals, and had tried a dozen marketing programs before. Use her if Craig says he has been in business a long time and past marketing did not stick. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-8OQzUEBer0">https://quantums-institute.com/due-diligence-consultingandprofessional#section-8OQzUEBer0</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>He and his wife, Pinky, started the catering business by accident. Friends convinced them to enter the San Francisco Street Food Festival, they sold 2,000 waffles that Saturday, and they won the "Vote for Your Vendor" contest. (Broadly Q&amp;A, "Pinx Catering Customer Story," October 2016)</li>
+<li>He jokes on his site that he built a successful catering business without going to culinary school, and that he can't cook. (Common Sense Revenue home page)</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Douglas Lundrigan · Call 1 · 4:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Douglas Lundrigan · Pulse AI · Call 1 · Mon Dec 14, 2026, 4:00 PM ET (2:00 PM Mountain) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Douglas Lundrigan, MBA, is Chief AI Officer and Co-founder of Pulse AI. The booking email is the company address, solutions@my-pulse-ai.com (Pulse AI About page).</li>
+<li>He founded Lighthouse Leadership in 2012 and has spent over thirty years on leadership, change, and human performance, designing development programs across healthcare, government, financial services, technology, and manufacturing (Pulse AI About page; Lighthouse Leadership Our Team page).</li>
+<li>He was born and raised in Edmonton, Canada, and moved to the United States in 1988. Pulse AI is located in Nampa, Idaho, and his GHL timezone is Mountain (his Udemy instructor profile; Pulse AI site).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Pulse AI helps healthcare practice owners make agentic AI work. It promises to save each provider at least five hours a week, and it focuses on the people side of AI adoption as much as the technology (Pulse AI home page).</li>
+<li>Its work runs in phases: an AI Readiness Diagnostic, workflow mapping and redesign, AI change leadership training and coaching, data preparation, implementation through a network of AI specialists, and ongoing support (Pulse AI Services page).</li>
+<li>Pulse AI is a certified woman- and minority-owned business. Gigi Gonzalez is the CEO and founder (Pulse AI About page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Leaders and owners of healthcare practices, including medical, dental, chiropractic, and optometry practices, group practices, and specialty practices (Pulse AI home page).</li>
+<li>The site speaks directly to doctors who feel that being a doctor and a practice owner are both full-time jobs (Pulse AI home page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>The site says over 90% of organizational AI initiatives fail to deliver meaningful ROI, because organizations focus on the tool and neglect the people (Pulse AI home page, citing MIT).</li>
+<li>Practice owners buy AI tools that go unused, staff fear AI will take their jobs, and owners worry about security, governance, and HIPAA compliance (Pulse AI home page).</li>
+</ul>
+<h3>What&#x27;s interesting for this call</h3>
+<ul>
+<li>This is booked on the QS Business Growth Roadmap Call calendar. It is still his first sales call with us, and GHL lists it as his confirmed first sales call.</li>
+<li>He registered for webinar series 169 and booked this call from the webinar chat on Dec 8, 2026. On the booking form he picked "3-10K" for deal size per year and answered Yes to "interested in AI automation."</li>
+<li>Pulse AI has a CEO, Gigi Gonzalez, who is also his wife according to his Udemy profile. Ask early who else weighs in on a marketing investment.</li>
+<li>He is in Mountain time. The call is 4:00 PM ET, which is 2:00 PM for him.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Tejas Parkish of Akshar Business Group is a finance consultant who sells only to finance directors and CFOs. He raised the worry that his market is too small and too senior for webinars, and his first webinar still brought 80+ attendees and 15 qualified sales calls, by his own account. Use him if Douglas says healthcare practice owners are too busy or too senior to attend a webinar. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s">https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s</a></li>
+<li>Philipp Von Schulthess of Oxoia sells building-energy software to municipalities, pension funds, and facility managers. He still filled webinars with that technical, institutional buyer and closed the largest deal in the company's history off one. Use him if Douglas says his buyers are too niche or too technical. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I">https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I</a></li>
+<li>Jason Rotman is a licensed financial advisor in a compliance-heavy, regulated field. Use him if Douglas says healthcare is too regulated, or that senior buyers do not attend webinars. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-UCiG71YLFS">https://quantums-institute.com/due-diligence-consultingandprofessional#section-UCiG71YLFS</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>Volunteer service has been an integral part of his life. He has held leadership roles at the Epilepsy Foundation, the Cystic Fibrosis Foundation, the Boy Scouts of America, and the YMCA. (Lighthouse Leadership Our Team page)</li>
+<li>He loves gardening, hiking, traveling, and doing volunteer service with his wife. (his Udemy instructor profile)</li>
+<li>He is Canadian by birth and American by choice, and he has lived in seven US states since 1988. (his Udemy instructor profile)</li>
+</ul>
+      </div>
+    </details>
+
+    <p class="note">Prep packs for today’s confirmed calls. Expand a pack when you’re ready.</p>
+  </div>
+<script>
+    function setAll(open) {
+      document.querySelectorAll('details.pack').forEach(d => d.open = open);
+    }
+  </script>
+</body>
+</html>
