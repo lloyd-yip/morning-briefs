@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Morning brief · Ryan · Tue Dec 15, 2026</title>
+<style>
+
+  :root {
+    --bg: #0f1419;
+    --card: #1a222c;
+    --border: #2a3544;
+    --text: #e8eef5;
+    --muted: #9aabbd;
+    --accent: #5b9fd4;
+    --body: #c5d4e3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+    padding: 20px 14px 56px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.3rem; font-weight: 650; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 18px; }
+  button {
+    background: var(--card); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; font-size: 0.85rem; cursor: pointer;
+  }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: #1e3a55; border-color: var(--accent); }
+  .slate {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px 16px; margin-bottom: 14px;
+  }
+  .slate h2 {
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); margin: 0 0 10px;
+  }
+  .slot { padding: 12px 0; border-top: 1px solid var(--border); }
+  .slot:first-of-type { border-top: none; padding-top: 0; }
+  .slot strong { display: block; font-size: 0.98rem; margin-bottom: 0; }
+  details.pack {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    margin-bottom: 10px; overflow: hidden;
+  }
+  details.pack > summary {
+    list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  }
+  details.pack > summary::-webkit-details-marker { display: none; }
+  details.pack > summary::after { content: none; }
+  .expand-pill {
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    color: #0f1419;
+    background: var(--accent);
+    border-radius: 999px;
+    padding: 4px 10px;
+    line-height: 1.2;
+  }
+  .expand-pill::after { content: "Expand"; }
+  details.pack[open] .expand-pill::after { content: "Collapse"; }
+  .body {
+    padding: 0 16px 16px; border-top: 1px solid var(--border);
+    color: var(--body); font-size: 0.92rem;
+  }
+  .body h3 {
+    color: var(--muted); font-size: 0.75rem; text-transform: uppercase;
+    letter-spacing: 0.04em; margin: 14px 0 6px;
+  }
+  .body ul, .body ol { margin: 0; padding-left: 1.15rem; }
+  .body li { margin: 6px 0; }
+  .body p { margin: 6px 0; }
+  .body b { color: var(--text); }
+  .note { margin-top: 18px; color: var(--muted); font-size: 0.8rem; }
+
+</style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Morning brief · Ryan</h1>
+      <p class="meta">Tue Dec 15, 2026 · unique dated URL · packs start collapsed</p>
+    </header>
+
+    <div class="toolbar">
+      <button class="primary" type="button" onclick="setAll(true)">Expand all</button>
+      <button type="button" onclick="setAll(false)">Collapse all</button>
+    </div>
+
+    <section class="slate">
+      <h2>Today’s slate</h2>
+      <div class="slot">
+        <strong>1:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/OFdMgJ2LZxisKqqyonQB">Jake Vander Pol</a> · Call 1 · Unlimited Investors Group</strong>
+      </div>
+      <div class="slot">
+        <strong>3:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/0hbnzF5CBn2R5Q7MbRP1">Unnamed contact (charliesuede&#64;gmail.com)</a> · Call 1 · Company not given</strong>
+      </div>
+      <div class="slot">
+        <strong>4:00 PM ET · <a href="https://app.gohighlevel.com/v2/location/G7ZOWCq78JrzUjlLMCxt/contacts/detail/p65etvcFJmiwnOCpgOvJ">Christopher Thurin</a> · Call 1 · Arx Capital Partners</strong>
+      </div>
+    </section>
+
+    <details class="pack">
+      <summary><span>Jake Vander Pol · Call 1 · 1:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Jake Vander Pol · Unlimited Investors Group · Call 1 · Tue Dec 15, 2026, 1:00 PM ET · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Jake is Director of Advanced Markets at Unlimited Investors Group (UIG). His LinkedIn headline also lists him as owner of Iron Antler Wealth &amp; Legacy, working in life insurance and retirement planning (his LinkedIn profile).</li>
+<li>His LinkedIn lists him as Director of Annuity Sales and Distribution at UIG since March 2026, and as an insurance broker with Family First Life and VenSure Financial Group since 2023 (his LinkedIn profile).</li>
+<li>He is based in Tazewell, Tennessee, and his GHL timezone is Eastern (his LinkedIn profile; GHL contact record).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>UIG is a national insurance IMO (independent marketing organization). It gives independent agents and agencies the infrastructure to grow, including contracting, training, CRM and marketing support, and "a team that actually picks up the phone" (UIG LinkedIn company page).</li>
+<li>UIG's site offers carrier access across final expense, whole life, IUL, annuities, Medicare and ACA plans, plus office support, marketing support, and agent training (UIG home page).</li>
+<li>UIG was founded in 2018 and has about 47 employees, up about 67% year over year (UIG LinkedIn company page).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Independent insurance agents and agency owners who want help growing, recruiting, and writing more business (Jake's LinkedIn post "If your IMO disappeared tomorrow...", October 2026).</li>
+<li>Annuity producers who want more qualified people to sit down with. Jake is recruiting agents to present UIG's educational retirement seminars (Jake's LinkedIn post on the seminar program, September 2026).</li>
+<li>On the client side, families looking to protect retirement income with tax-efficient solutions and fixed indexed annuities (Jake's LinkedIn post, August 2026).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Jake says many IMOs offer contracts and a commission grid but do little to help an agency recruit, train, and grow, so agency owners end up "just another number on a production report" (Jake's LinkedIn post "If your IMO disappeared tomorrow...", October 2026).</li>
+<li>Annuity producers often know they could help more people if they had more people to sit down with. UIG's seminar program handles the marketing and puts people in the room (Jake's LinkedIn post on the seminar program, September 2026).</li>
+</ul>
+<h3>What's interesting for this call</h3>
+<ul>
+<li>This is booked on the QS Business Growth Roadmap Call calendar, but it is his first sales call with us. GHL lists it as his confirmed first sales call, his Sales Pipeline stage is Upcoming 1st Call Booked, and it is his only appointment.</li>
+<li>He registered for webinar series 169 on Dec 8 and booked from the webinar chat the same day. On the booking form he picked "50-100K" for deal size per year, answered Yes to "interested in AI automation," and gave "booking more leads" as the reason for the call.</li>
+<li>In October he posted about a trip to Scottsdale to meet partners at "Quantum," where the talks covered growing annuity business and using media and marketing to help agents reach more people (Jake's LinkedIn post "Growth doesn't happen by standing still," October 2026). Worth asking early what he wants from this call.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Ken and Rory of ZEA Financial are fee-based financial planners in a compliance-heavy field. Before us they had spent money on cold callers, bought annuity and brokerage lead lists, and run $13,000 dinner seminars, and they went on to book 87 calls in nine months. Use them if Jake says insurance is too regulated for webinars, or that seminars and lead lists already cover it. Proof page: <a href="https://quantums-institute.com/due-diligence-home">https://quantums-institute.com/due-diligence-home</a></li>
+<li>Jason Rotman of Elevate Financial is a licensed financial advisor in a regulated industry. He answers head-on the worry that high-income and senior buyers will not attend webinars. Use him if Jake doubts that retirement-minded or affluent prospects would show up to a webinar. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-UCiG71YLFS">https://quantums-institute.com/due-diligence-consultingandprofessional#section-UCiG71YLFS</a></li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Unnamed contact (charliesuede@gmail.com) · Call 1 · 3:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Unnamed contact (booked as charliesuede@gmail.com) · Company not given · Call 1 · Tue Dec 15, 2026, 3:00 PM ET · Ryan Matsumori</b></p>
+<h3>Who they are</h3>
+<ul>
+<li>GHL has no first name, last name, company, phone, or LinkedIn for this contact. The only identifier is the booking email, charliesuede@gmail.com (GHL contact record).</li>
+<li>The contact record lists the country as Estonia and the timezone as Eastern (GHL contact record).</li>
+<li>Ask for their name and business at the start of the call.</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>No company or website is on the booking, so there is nothing reliable to say about what they sell yet. Find out live.</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Not known from the booking. Ask who their customers are.</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Not known from the booking. Ask what problem they solve for their customers.</li>
+</ul>
+<h3>What's interesting for this call</h3>
+<ul>
+<li>This is a Business Evaluation Call booking, and it is their first sales call with us. GHL lists it as their confirmed first sales call, and the Sales Pipeline stage is Upcoming 1st Call Booked.</li>
+<li>They booked on Nov 24, 2026 from the webinar chat, three weeks before the call. Their webinar registration was for series 166 and the booked call is tied to series 167.</li>
+<li>The automated reminder emails greet them with a blank name, so they may not feel personally expected. Open warmly and confirm who you are speaking with.</li>
+</ul>
+      </div>
+    </details>
+
+    <details class="pack">
+      <summary><span>Christopher Thurin · Call 1 · 4:00 PM ET</span><span class="expand-pill" aria-hidden="true"></span></summary>
+      <div class="body">
+<p><b>Christopher (Chris) Thurin · Arx Capital Partners · Call 1 · Tue Dec 15, 2026, 4:00 PM ET (1:00 PM Pacific) · Ryan Matsumori</b></p>
+<h3>Who he is</h3>
+<ul>
+<li>Chris is the Founder and Managing Partner of Arx Capital Partners, which he started in December 2024 (his LinkedIn profile).</li>
+<li>He founded and ran BenefitsResource, a regional employee benefits consulting firm and insurance brokerage, from 1992 until it merged with OneDigital in 2014 (his LinkedIn profile).</li>
+<li>At OneDigital he led the West Region, which grew tenfold through acquisitions and organic growth, then became EVP of Organic Growth, where the organic growth rate tripled (his LinkedIn About).</li>
+<li>He is based in Laguna Beach, California, and his GHL timezone is Pacific (his LinkedIn profile; GHL contact record).</li>
+</ul>
+<h3>The business</h3>
+<ul>
+<li>Arx is his family office investment platform. It buys, builds, and holds privately held businesses "with no exit clock," mostly in control positions, with some minority stakes through a board seat (his LinkedIn About).</li>
+<li>The site positions Arx as operator-led private equity, "built by entrepreneurs, for entrepreneurs," and says it has completed 40+ control transactions (Arx Capital Partners home page).</li>
+<li>Its focus sectors are healthcare, commercial and facility services, niche manufacturing, aerospace and defense, and real estate (Arx Capital Partners home page).</li>
+<li>He also sits on the board of Acuri, an AI-based Medicare claims compliance platform for skilled nursing operators (his LinkedIn profile).</li>
+</ul>
+<h3>Who they sell to</h3>
+<ul>
+<li>Founder-led and owner-led businesses in the Western United States with $1M to $5M EBITDA and $5M to $35M revenue, where the owner faces retirement, succession, or wants a growth partner (Arx Capital Partners home page).</li>
+<li>Owners who care what happens to their team and legacy after they sell, and who may want to roll equity for a "second bite" (Arx Capital Partners home page; his LinkedIn About).</li>
+<li>Intermediaries such as business brokers and investment bankers who bring deals (Arx Capital Partners home page).</li>
+</ul>
+<h3>Problem they solve</h3>
+<ul>
+<li>Arx says private equity is often run by financiers who have rarely built a business, so owners worry about what happens to their people and legacy after the sale (Arx Capital Partners home page).</li>
+<li>Chris says that having sold businesses of his own, he knows what that decision costs an owner, and that is why he built Arx to hold long term and grow the people already there (his LinkedIn About).</li>
+</ul>
+<h3>What's interesting for this call</h3>
+<ul>
+<li>This is booked on the QS Business Growth Roadmap Call calendar, but it is his first sales call with us. GHL lists it as his confirmed first sales call, his Sales Pipeline stage is Upcoming 1st Call Booked, and it is his only appointment.</li>
+<li>He was invited to webinar series 169 by calendar invite on Dec 2 and booked this call on Dec 8 from the webinar nurture emails. On the booking form he picked "10-25K" for deal size per year and answered Yes to "interested in AI automation."</li>
+<li>His likely need is a steady flow of owner conversations and deal flow from founder-led businesses. Ask early whether he wants to reach owners directly, intermediaries, or both.</li>
+</ul>
+<h3>Case studies to have ready</h3>
+<ul>
+<li>Tejas Parkish of Akshar Consulting sells to senior finance leaders and raised the worry that his market is too small and too senior for webinars. He answers it himself and prefers a few real conversations over many junk leads. Use him if Chris says business owners are too senior or too few to reach with webinars. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s">https://quantums-institute.com/due-diligence-consultingandprofessional#section-G-VQ82Di65s</a></li>
+<li>Philipp Von Schulthess of Oxoia sells to municipalities, pension funds, and professional investors, and grew mostly on referrals before. He still filled webinars with that institutional buyer and closed the largest deal in company history off one. Use him if Chris says owners and intermediaries come through relationships, not outreach. Proof page: <a href="https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I">https://quantums-institute.com/due-diligence-software#section-Xqv-egBah3I</a></li>
+<li>Gene Rosendale of Advocate Advisors works with privately held small and mid-size businesses. He spent five years and four agencies getting five qualified prospects, then matched that in six months with us. Use him if Chris has paid for deal sourcing or marketing before and it did not deliver. Proof page: <a href="https://quantums-institute.com/due-diligence-consultingandprofessional#section-LWwnpIIvtM">https://quantums-institute.com/due-diligence-consultingandprofessional#section-LWwnpIIvtM</a></li>
+</ul>
+<h3>Rapport (personal)</h3>
+<ul>
+<li>He publicly cheered on his son Julien, co-founder of Civitas Prima, an Orange County community for young leaders, after Julien interviewed Palmer Luckey, ending the post with "Proud of you, Kiddo!" (his LinkedIn post, July 2026)</li>
+</ul>
+      </div>
+    </details>
+
+    <p class="note">Prep packs for today’s confirmed calls. Expand a pack when you’re ready.</p>
+  </div>
+<script>
+    function setAll(open) {
+      document.querySelectorAll('details.pack').forEach(d => d.open = open);
+    }
+  </script>
+</body>
+</html>
